@@ -49224,7 +49224,7 @@
     ],
     "logical_source": "imap_glows_l2_hist",
     "logical_source_description": "IMAP Mission GLOWS Instrument Level-2 Histogram Data",
-    "generation_date": "2026-11-26",
+    "generation_date": "2026-11-29",
     "data_level": "l2",
     "instrument": "GLOWS",
     "mission": "IMAP",
@@ -51074,12 +51074,22 @@
       {
         "start_time": "2026-11-24T00:00:00+00:00",
         "end_time": "2026-11-25T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/glows/l2/2026/11/imap_glows_l2_hist_20261124-repoint00442_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/glows/l2/2026/11/imap_glows_l2_hist_20261124-repoint00442_v002.0003.cdf"
       },
       {
         "start_time": "2026-11-25T00:00:00+00:00",
         "end_time": "2026-11-26T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/glows/l2/2026/11/imap_glows_l2_hist_20261125-repoint00443_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/glows/l2/2026/11/imap_glows_l2_hist_20261125-repoint00443_v002.0004.cdf"
+      },
+      {
+        "start_time": "2026-11-26T00:00:00+00:00",
+        "end_time": "2026-11-27T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/glows/l2/2026/11/imap_glows_l2_hist_20261126-repoint00444_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-11-27T00:00:00+00:00",
+        "end_time": "2026-11-28T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/glows/l2/2026/11/imap_glows_l2_hist_20261127-repoint00445_v002.0001.cdf"
       }
     ]
   },
@@ -51304,7 +51314,7 @@
     ],
     "logical_source": "imap_glows_l3a_hist",
     "logical_source_description": "IMAP Mission GLOWS Instrument Light Curve",
-    "generation_date": "2026-11-26",
+    "generation_date": "2026-11-29",
     "data_level": "l3a",
     "instrument": "GLOWS",
     "mission": "IMAP",
@@ -53154,12 +53164,22 @@
       {
         "start_time": "2026-11-24T00:00:00+00:00",
         "end_time": "2026-11-25T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/glows/l3a/2026/11/imap_glows_l3a_hist_20261124-repoint00442_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/glows/l3a/2026/11/imap_glows_l3a_hist_20261124-repoint00442_v002.0003.cdf"
       },
       {
         "start_time": "2026-11-25T00:00:00+00:00",
         "end_time": "2026-11-26T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/glows/l3a/2026/11/imap_glows_l3a_hist_20261125-repoint00443_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/glows/l3a/2026/11/imap_glows_l3a_hist_20261125-repoint00443_v002.0003.cdf"
+      },
+      {
+        "start_time": "2026-11-26T00:00:00+00:00",
+        "end_time": "2026-11-27T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/glows/l3a/2026/11/imap_glows_l3a_hist_20261126-repoint00444_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-11-27T00:00:00+00:00",
+        "end_time": "2026-11-28T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/glows/l3a/2026/11/imap_glows_l3a_hist_20261127-repoint00445_v002.0001.cdf"
       }
     ]
   },
@@ -113236,7 +113256,7 @@
     ],
     "logical_source": "imap_swapi_l3a_proton-sw",
     "logical_source_description": "IMAP Mission SWAPI Instrument Proton Solar Wind Parameters",
-    "generation_date": "2026-11-27",
+    "generation_date": "2026-11-29",
     "data_level": "l3a",
     "instrument": "SWAPI",
     "mission": "IMAP",
@@ -115126,7 +115146,12 @@
       {
         "start_time": "2026-11-26T00:00:00+00:00",
         "end_time": "2026-11-27T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/11/imap_swapi_l3a_proton-sw_20261126_v002.0002.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/11/imap_swapi_l3a_proton-sw_20261126_v002.0004.cdf"
+      },
+      {
+        "start_time": "2026-11-28T00:00:00+00:00",
+        "end_time": "2026-11-29T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/11/imap_swapi_l3a_proton-sw_20261128_v002.0001.cdf"
       }
     ]
   },
@@ -115175,7 +115200,7 @@
     ],
     "logical_source": "imap_swapi_l3a_pui-he",
     "logical_source_description": "IMAP Mission SWAPI Instrument Pickup Ion Parameters",
-    "generation_date": "2026-11-27",
+    "generation_date": "2026-11-29",
     "data_level": "l3a",
     "instrument": "SWAPI",
     "mission": "IMAP",
@@ -117065,7 +117090,12 @@
       {
         "start_time": "2026-11-26T00:00:00+00:00",
         "end_time": "2026-11-27T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/11/imap_swapi_l3a_pui-he_20261126_v001.0002.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/11/imap_swapi_l3a_pui-he_20261126_v001.0004.cdf"
+      },
+      {
+        "start_time": "2026-11-28T00:00:00+00:00",
+        "end_time": "2026-11-29T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/11/imap_swapi_l3a_pui-he_20261128_v001.0001.cdf"
       }
     ]
   },
@@ -119066,7 +119096,7 @@
     ],
     "logical_source": "imap_swe_l2_sci",
     "logical_source_description": "IMAP Mission SWE Instrument Level-2 Science Data",
-    "generation_date": "2026-11-26",
+    "generation_date": "2026-11-29",
     "data_level": "l2",
     "instrument": "SWE",
     "mission": "IMAP",
@@ -121041,7 +121071,7 @@
       {
         "start_time": "2026-11-26T00:00:00+00:00",
         "end_time": "2026-11-27T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l2/2026/11/imap_swe_l2_sci_20261126_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l2/2026/11/imap_swe_l2_sci_20261126_v002.0002.cdf"
       }
     ]
   },
