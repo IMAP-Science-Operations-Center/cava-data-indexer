@@ -25,7 +25,7 @@
     ],
     "logical_source": "imap_mag_l1d_burst-dsrf",
     "logical_source_description": "IMAP Mission MAG Burst Rate Instrument Level-1D Data in Despun Spacecraft Reference Frame",
-    "generation_date": "2026-12-02",
+    "generation_date": "2026-12-05",
     "data_level": "l1d",
     "instrument": "MAG",
     "mission": "IMAP",
@@ -2171,6 +2171,16 @@
         "start_time": "2026-12-01T00:00:00+00:00",
         "end_time": "2026-12-02T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_burst-dsrf_20261201_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-02T00:00:00+00:00",
+        "end_time": "2026-12-03T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_burst-dsrf_20261202_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-03T00:00:00+00:00",
+        "end_time": "2026-12-04T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_burst-dsrf_20261203_v002.0001.cdf"
       }
     ]
   },
@@ -2200,7 +2210,7 @@
     ],
     "logical_source": "imap_mag_l1d_burst-gse",
     "logical_source_description": "IMAP Mission MAG Burst Rate Instrument Level-1D Data in Geocentric Solar Ecliptic Reference Frame",
-    "generation_date": "2026-12-02",
+    "generation_date": "2026-12-05",
     "data_level": "l1d",
     "instrument": "MAG",
     "mission": "IMAP",
@@ -4346,6 +4356,16 @@
         "start_time": "2026-12-01T00:00:00+00:00",
         "end_time": "2026-12-02T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_burst-gse_20261201_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-02T00:00:00+00:00",
+        "end_time": "2026-12-03T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_burst-gse_20261202_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-03T00:00:00+00:00",
+        "end_time": "2026-12-04T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_burst-gse_20261203_v002.0001.cdf"
       }
     ]
   },
@@ -4375,7 +4395,7 @@
     ],
     "logical_source": "imap_mag_l1d_burst-rtn",
     "logical_source_description": "IMAP Mission MAG Burst Rate Instrument Level-1D Data in Radial-Tangential-Normal Reference Frame",
-    "generation_date": "2026-12-02",
+    "generation_date": "2026-12-05",
     "data_level": "l1d",
     "instrument": "MAG",
     "mission": "IMAP",
@@ -6521,6 +6541,16 @@
         "start_time": "2026-12-01T00:00:00+00:00",
         "end_time": "2026-12-02T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_burst-rtn_20261201_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-02T00:00:00+00:00",
+        "end_time": "2026-12-03T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_burst-rtn_20261202_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-03T00:00:00+00:00",
+        "end_time": "2026-12-04T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_burst-rtn_20261203_v002.0001.cdf"
       }
     ]
   },
@@ -6550,7 +6580,7 @@
     ],
     "logical_source": "imap_mag_l1d_burst-srf",
     "logical_source_description": "IMAP Mission MAG Burst Rate Instrument Level-1D Data in Spacecraft Reference Frame",
-    "generation_date": "2026-12-02",
+    "generation_date": "2026-12-05",
     "data_level": "l1d",
     "instrument": "MAG",
     "mission": "IMAP",
@@ -8696,6 +8726,16 @@
         "start_time": "2026-12-01T00:00:00+00:00",
         "end_time": "2026-12-02T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_burst-srf_20261201_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-02T00:00:00+00:00",
+        "end_time": "2026-12-03T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_burst-srf_20261202_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-03T00:00:00+00:00",
+        "end_time": "2026-12-04T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_burst-srf_20261203_v002.0001.cdf"
       }
     ]
   },
@@ -8725,7 +8765,7 @@
     ],
     "logical_source": "imap_mag_l1d_norm-dsrf",
     "logical_source_description": "IMAP Mission MAG Normal Rate Instrument Level-1D Data in Despun Spacecraft Reference Frame",
-    "generation_date": "2026-12-02",
+    "generation_date": "2026-12-05",
     "data_level": "l1d",
     "instrument": "MAG",
     "mission": "IMAP",
@@ -10871,6 +10911,16 @@
         "start_time": "2026-12-01T00:00:00+00:00",
         "end_time": "2026-12-02T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_norm-dsrf_20261201_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-02T00:00:00+00:00",
+        "end_time": "2026-12-03T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_norm-dsrf_20261202_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-03T00:00:00+00:00",
+        "end_time": "2026-12-04T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_norm-dsrf_20261203_v002.0001.cdf"
       }
     ]
   },
@@ -10900,7 +10950,7 @@
     ],
     "logical_source": "imap_mag_l1d_norm-gse",
     "logical_source_description": "IMAP Mission MAG Normal Rate Instrument Level-1D Data in Geocentric Solar Ecliptic Reference Frame",
-    "generation_date": "2026-12-02",
+    "generation_date": "2026-12-05",
     "data_level": "l1d",
     "instrument": "MAG",
     "mission": "IMAP",
@@ -13046,6 +13096,16 @@
         "start_time": "2026-12-01T00:00:00+00:00",
         "end_time": "2026-12-02T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_norm-gse_20261201_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-02T00:00:00+00:00",
+        "end_time": "2026-12-03T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_norm-gse_20261202_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-03T00:00:00+00:00",
+        "end_time": "2026-12-04T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_norm-gse_20261203_v002.0001.cdf"
       }
     ]
   },
@@ -13075,7 +13135,7 @@
     ],
     "logical_source": "imap_mag_l1d_norm-rtn",
     "logical_source_description": "IMAP Mission MAG Normal Rate Instrument Level-1D Data in Radial-Tangential-Normal Reference Frame",
-    "generation_date": "2026-12-02",
+    "generation_date": "2026-12-05",
     "data_level": "l1d",
     "instrument": "MAG",
     "mission": "IMAP",
@@ -15221,6 +15281,16 @@
         "start_time": "2026-12-01T00:00:00+00:00",
         "end_time": "2026-12-02T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_norm-rtn_20261201_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-02T00:00:00+00:00",
+        "end_time": "2026-12-03T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_norm-rtn_20261202_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-03T00:00:00+00:00",
+        "end_time": "2026-12-04T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_norm-rtn_20261203_v002.0001.cdf"
       }
     ]
   },
@@ -15250,7 +15320,7 @@
     ],
     "logical_source": "imap_mag_l1d_norm-srf",
     "logical_source_description": "IMAP Mission MAG Normal Rate Instrument Level-1D Data in Spacecraft Reference Frame",
-    "generation_date": "2026-12-02",
+    "generation_date": "2026-12-05",
     "data_level": "l1d",
     "instrument": "MAG",
     "mission": "IMAP",
@@ -17396,6 +17466,16 @@
         "start_time": "2026-12-01T00:00:00+00:00",
         "end_time": "2026-12-02T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_norm-srf_20261201_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-02T00:00:00+00:00",
+        "end_time": "2026-12-03T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_norm-srf_20261202_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-03T00:00:00+00:00",
+        "end_time": "2026-12-04T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l1d/2026/12/imap_mag_l1d_norm-srf_20261203_v002.0001.cdf"
       }
     ]
   },
@@ -76410,7 +76490,7 @@
     ],
     "logical_source": "imap_hit_l3_macropixel",
     "logical_source_description": "IMAP Mission HIT Instrument Level-3 Macropixel Intensity Science Data",
-    "generation_date": "2026-12-02",
+    "generation_date": "2026-12-05",
     "data_level": "l3",
     "instrument": "HIT",
     "mission": "IMAP",
@@ -78486,6 +78566,11 @@
         "start_time": "2026-12-01T00:00:00+00:00",
         "end_time": "2026-12-02T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/hit/l3/2026/12/imap_hit_l3_macropixel_20261201_v001.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-03T00:00:00+00:00",
+        "end_time": "2026-12-04T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l3/2026/12/imap_hit_l3_macropixel_20261203_v001.0001.cdf"
       }
     ]
   },
@@ -83247,7 +83332,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_ilo-spxnsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_ilo-spxnsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0002.cdf"
       }
     ]
   },
@@ -83313,7 +83398,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_ilo-spxsbsMsk-h-hf-nsp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_ilo-spxsbsMsk-h-hf-nsp-ram-hae-6deg-6mo_20260625_v001.0002.cdf"
       }
     ]
   },
@@ -83379,7 +83464,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_ilo-spxsbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_ilo-spxsbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0002.cdf"
       }
     ]
   },
@@ -83445,7 +83530,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_ilo-spxsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_ilo-spxsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0002.cdf"
       }
     ]
   },
@@ -83605,7 +83690,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l075-spxnsnbs-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l075-spxnsnbs-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0002.cdf"
       }
     ]
   },
@@ -83671,7 +83756,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l075-spxnsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l075-spxnsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0002.cdf"
       }
     ]
   },
@@ -83737,7 +83822,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l075-spxsbs-h-hf-nsp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l075-spxsbs-h-hf-nsp-ram-hae-6deg-6mo_20260625_v001.0002.cdf"
       }
     ]
   },
@@ -83864,7 +83949,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l075-spxsbsMsk-h-hf-nsp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l075-spxsbsMsk-h-hf-nsp-ram-hae-6deg-6mo_20260625_v001.0002.cdf"
       }
     ]
   },
@@ -84085,7 +84170,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l090-spxnsnbs-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l090-spxnsnbs-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0002.cdf"
       }
     ]
   },
@@ -84151,7 +84236,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l090-spxnsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l090-spxnsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0002.cdf"
       }
     ]
   },
@@ -84217,7 +84302,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l090-spxsbs-h-hf-nsp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l090-spxsbs-h-hf-nsp-ram-hae-6deg-6mo_20260625_v001.0002.cdf"
       }
     ]
   },
@@ -84344,7 +84429,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l090-spxsbsMsk-h-hf-nsp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l090-spxsbsMsk-h-hf-nsp-ram-hae-6deg-6mo_20260625_v001.0002.cdf"
       }
     ]
   },
@@ -84565,7 +84650,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l105-spxnsnbs-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l105-spxnsnbs-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0002.cdf"
       }
     ]
   },
@@ -84631,7 +84716,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l105-spxnsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l105-spxnsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20260625_v001.0002.cdf"
       }
     ]
   },
@@ -84697,7 +84782,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l105-spxsbs-h-hf-nsp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l105-spxsbs-h-hf-nsp-ram-hae-6deg-6mo_20260625_v001.0002.cdf"
       }
     ]
   },
@@ -84824,7 +84909,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l105-spxsbsMsk-h-hf-nsp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_l105-spxsbsMsk-h-hf-nsp-ram-hae-6deg-6mo_20260625_v001.0002.cdf"
       }
     ]
   },
@@ -110844,7 +110929,17 @@
       {
         "start_time": "2026-12-02T00:00:00+00:00",
         "end_time": "2026-12-03T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/12/imap_swapi_l3a_proton-sw_20261202_v003.0003.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/12/imap_swapi_l3a_proton-sw_20261202_v003.0005.cdf"
+      },
+      {
+        "start_time": "2026-12-03T00:00:00+00:00",
+        "end_time": "2026-12-04T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/12/imap_swapi_l3a_proton-sw_20261203_v003.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-04T00:00:00+00:00",
+        "end_time": "2026-12-05T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/12/imap_swapi_l3a_proton-sw_20261204_v003.0001.cdf"
       }
     ]
   },
@@ -112808,7 +112903,17 @@
       {
         "start_time": "2026-12-02T00:00:00+00:00",
         "end_time": "2026-12-03T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/12/imap_swapi_l3a_pui-he_20261202_v001.0003.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/12/imap_swapi_l3a_pui-he_20261202_v001.0005.cdf"
+      },
+      {
+        "start_time": "2026-12-03T00:00:00+00:00",
+        "end_time": "2026-12-04T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/12/imap_swapi_l3a_pui-he_20261203_v001.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-04T00:00:00+00:00",
+        "end_time": "2026-12-05T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/12/imap_swapi_l3a_pui-he_20261204_v001.0001.cdf"
       }
     ]
   },
