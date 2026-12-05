@@ -93890,6 +93890,172 @@
   {
     "variables": [
       {
+        "variable_name": "bg_intensity_stat_uncert",
+        "catalog_description": "IMAP Lo H Background Inten Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "support_data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Unc"
+      },
+      {
+        "variable_name": "bg_intensity_sys_err",
+        "catalog_description": "IMAP Lo H Background Inten Sys. Err., HAE Helio Frame, Surv Corr, Ram, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "support_data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Non-statistical Error"
+      },
+      {
+        "variable_name": "bg_intensity",
+        "catalog_description": "IMAP Lo H Background Inten, HAE Helio Frame, Surv Corr, Ram, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Intensity"
+      },
+      {
+        "variable_name": "ena_intensity_stat_uncert",
+        "catalog_description": "IMAP Lo H Inten Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "support_data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_intensity_sys_err_minus",
+        "catalog_description": "IMAP Lo H Inten Sys. Err. Lower, HAE Helio Frame, Surv Corr, Ram, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "support_data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Non-statistical Error Lower"
+      },
+      {
+        "variable_name": "ena_intensity_sys_err_plus",
+        "catalog_description": "IMAP Lo H Inten Sys. Err. Upper, HAE Helio Frame, Surv Corr, Ram, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "support_data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Non-statistical Error Upper"
+      },
+      {
+        "variable_name": "ena_intensity_sys_err",
+        "catalog_description": "IMAP Lo H Inten Sys. Err., HAE Helio Frame, Surv Corr, Ram, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "support_data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Non-statistical Error"
+      },
+      {
+        "variable_name": "ena_intensity",
+        "catalog_description": "IMAP Lo H Inten, HAE Helio Frame, Surv Corr, Ram, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Intensity"
+      },
+      {
+        "variable_name": "survival_probability",
+        "catalog_description": "IMAP Lo H Survival Probability, HAE Helio Frame, Surv Corr, Ram, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "survival probability"
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Lo (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Lo"
+      }
+    ],
+    "logical_source": "imap_lo_l3_ilo-enasbsMsk-h-hf-sp-ram-hae-6deg-6mo",
+    "logical_source_description": "IMAP-lo Level-3 Survival Corrected",
+    "generation_date": "2026-12-05",
+    "data_level": "l3",
+    "instrument": "IMAP-Lo",
+    "mission": "IMAP",
+    "file_cadence": "six_month_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2026-06-25T00:00:00+00:00",
+        "end_time": "2026-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_ilo-enasbsMsk-h-hf-sp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Lo H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Ram, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Lo H Spectral Index, HAE Helio Frame, Surv Corr, Ram, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Lo H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Lo H Spectral Scalar, HAE Helio Frame, Surv Corr, Ram, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Lo H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Lo (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Lo"
+      }
+    ],
+    "logical_source": "imap_lo_l3_ilo-spxsbsMsk-h-hf-sp-ram-hae-6deg-6mo",
+    "logical_source_description": "IMAP-lo Level-3 Spectral Fit Index Map",
+    "generation_date": "2026-12-05",
+    "data_level": "l3",
+    "instrument": "IMAP-Lo",
+    "mission": "IMAP",
+    "file_cadence": "six_month_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2026-06-25T00:00:00+00:00",
+        "end_time": "2026-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/06/imap_lo_l3_ilo-spxsbsMsk-h-hf-sp-ram-hae-6deg-6mo_20260625_v001.0001.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
         "variable_name": "quality_bitmask",
         "catalog_description": "Bitmask indicating when spacecraft related activities influenced the measurement.",
         "display_type": "time_series",
