@@ -17606,7 +17606,7 @@
     ],
     "logical_source": "imap_codice_l2_hi-direct-events",
     "logical_source_description": "IMAP Mission CoDICE Hi Level-2 Event Data",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l2",
     "instrument": "CoDICE",
     "mission": "IMAP",
@@ -19491,7 +19491,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_hi-direct-events_20261206_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_hi-direct-events_20261206_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_hi-direct-events_20261207_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_hi-direct-events_20261208_v002.0001.cdf"
       }
     ]
   },
@@ -19570,7 +19580,7 @@
     ],
     "logical_source": "imap_codice_l2_hi-omni",
     "logical_source_description": "IMAP Mission CoDICE Hi Level-2 Omnidirectional Species Intensity Data",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l2",
     "instrument": "CoDICE",
     "mission": "IMAP",
@@ -21450,7 +21460,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_hi-omni_20261206_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_hi-omni_20261206_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_hi-omni_20261207_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_hi-omni_20261208_v002.0001.cdf"
       }
     ]
   },
@@ -21494,7 +21514,7 @@
     ],
     "logical_source": "imap_codice_l2_hi-sectored",
     "logical_source_description": "IMAP Mission CoDICE Hi Level-2 Sectored Species Intensity Data",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l2",
     "instrument": "CoDICE",
     "mission": "IMAP",
@@ -23374,7 +23394,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_hi-sectored_20261206_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_hi-sectored_20261206_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_hi-sectored_20261207_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_hi-sectored_20261208_v002.0001.cdf"
       }
     ]
   },
@@ -23425,7 +23455,7 @@
     ],
     "logical_source": "imap_codice_l2_lo-direct-events",
     "logical_source_description": "IMAP Mission CoDICE Lo Level-2 Event Data",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l2",
     "instrument": "CoDICE",
     "mission": "IMAP",
@@ -25305,7 +25335,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_lo-direct-events_20261206_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_lo-direct-events_20261206_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_lo-direct-events_20261207_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_lo-direct-events_20261208_v002.0001.cdf"
       }
     ]
   },
@@ -28188,7 +28228,7 @@
     ],
     "logical_source": "imap_codice_l2_lo-sw-species",
     "logical_source_description": "IMAP Mission CoDICE Lo Level-2 Sunward Species Intensity Data",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l2",
     "instrument": "CoDICE",
     "mission": "IMAP",
@@ -30063,7 +30103,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_lo-sw-species_20261206_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_lo-sw-species_20261206_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_lo-sw-species_20261207_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l2/2026/12/imap_codice_l2_lo-sw-species_20261208_v002.0001.cdf"
       }
     ]
   },
@@ -30170,7 +30220,7 @@
     ],
     "logical_source": "imap_codice_l3a_hi-direct-events",
     "logical_source_description": "IMAP Mission CoDICE Hi Instrument Direct Events",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l3a",
     "instrument": "CoDICE",
     "mission": "IMAP",
@@ -32050,7 +32100,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_hi-direct-events_20261206_v003.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_hi-direct-events_20261206_v003.0003.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_hi-direct-events_20261207_v003.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_hi-direct-events_20261208_v003.0001.cdf"
       }
     ]
   },
@@ -32115,7 +32175,7 @@
     ],
     "logical_source": "imap_codice_l3a_lo-direct-events",
     "logical_source_description": "IMAP Mission CoDICE Lo Instrument Direct Events",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l3a",
     "instrument": "CoDICE",
     "mission": "IMAP",
@@ -33995,7 +34055,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_lo-direct-events_20261206_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_lo-direct-events_20261206_v002.0003.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_lo-direct-events_20261207_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_lo-direct-events_20261208_v002.0001.cdf"
       }
     ]
   },
@@ -34102,7 +34172,7 @@
     ],
     "logical_source": "imap_codice_l3a_lo-partial-densities",
     "logical_source_description": "IMAP Mission CoDICE Lo Instrument Partial Densities",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l3a",
     "instrument": "CoDICE",
     "mission": "IMAP",
@@ -35977,7 +36047,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_lo-partial-densities_20261206_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_lo-partial-densities_20261206_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_lo-partial-densities_20261207_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_lo-partial-densities_20261208_v002.0001.cdf"
       }
     ]
   },
@@ -35993,7 +36073,7 @@
     ],
     "logical_source": "imap_codice_l3a_lo-sw-charge-state-distributions",
     "logical_source_description": "IMAP Mission CoDICE Instrument Charge State Distributions",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l3a",
     "instrument": "CoDICE",
     "mission": "IMAP",
@@ -37868,7 +37948,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_lo-sw-charge-state-distributions_20261206_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_lo-sw-charge-state-distributions_20261206_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_lo-sw-charge-state-distributions_20261207_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_lo-sw-charge-state-distributions_20261208_v002.0001.cdf"
       }
     ]
   },
@@ -37933,7 +38023,7 @@
     ],
     "logical_source": "imap_codice_l3a_lo-sw-ratios",
     "logical_source_description": "IMAP Mission CoDICE Lo Instrument SW Ratios",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l3a",
     "instrument": "CoDICE",
     "mission": "IMAP",
@@ -39808,7 +39898,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_lo-sw-ratios_20261206_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_lo-sw-ratios_20261206_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_lo-sw-ratios_20261207_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3a/2026/12/imap_codice_l3a_lo-sw-ratios_20261208_v002.0001.cdf"
       }
     ]
   },
@@ -41773,7 +41873,7 @@
     ],
     "logical_source": "imap_codice_l3b_lo-heplus-3d-distribution",
     "logical_source_description": "IMAP Mission CoDICE Lo He+ 3d Instrument Frame Distributions",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l3b",
     "instrument": "CoDICE",
     "mission": "IMAP",
@@ -43648,7 +43748,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_lo-heplus-3d-distribution_20261206_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_lo-heplus-3d-distribution_20261206_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_lo-heplus-3d-distribution_20261207_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_lo-heplus-3d-distribution_20261208_v002.0001.cdf"
       }
     ]
   },
@@ -43671,7 +43781,7 @@
     ],
     "logical_source": "imap_codice_l3b_lo-heplusplus-3d-distribution",
     "logical_source_description": "IMAP Mission CoDICE Lo He++ 3d Instrument Frame Distributions",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l3b",
     "instrument": "CoDICE",
     "mission": "IMAP",
@@ -45546,7 +45656,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_lo-heplusplus-3d-distribution_20261206_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_lo-heplusplus-3d-distribution_20261206_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_lo-heplusplus-3d-distribution_20261207_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_lo-heplusplus-3d-distribution_20261208_v002.0001.cdf"
       }
     ]
   },
@@ -45569,7 +45689,7 @@
     ],
     "logical_source": "imap_codice_l3b_lo-hplus-3d-distribution",
     "logical_source_description": "IMAP Mission CoDICE Lo H+ 3d Instrument Frame Distributions",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l3b",
     "instrument": "CoDICE",
     "mission": "IMAP",
@@ -47444,7 +47564,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_lo-hplus-3d-distribution_20261206_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_lo-hplus-3d-distribution_20261206_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_lo-hplus-3d-distribution_20261207_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_lo-hplus-3d-distribution_20261208_v002.0001.cdf"
       }
     ]
   },
@@ -47467,7 +47597,7 @@
     ],
     "logical_source": "imap_codice_l3b_lo-oplus6-3d-distribution",
     "logical_source_description": "IMAP Mission CoDICE Lo O+6 3d Instrument Frame Distributions",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l3b",
     "instrument": "CoDICE",
     "mission": "IMAP",
@@ -49342,7 +49472,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_lo-oplus6-3d-distribution_20261206_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_lo-oplus6-3d-distribution_20261206_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_lo-oplus6-3d-distribution_20261207_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_lo-oplus6-3d-distribution_20261208_v002.0001.cdf"
       }
     ]
   },
@@ -68559,7 +68699,7 @@
     ],
     "logical_source": "imap_hit_l2_macropixel-intensity",
     "logical_source_description": "IMAP Mission HIT Instrument Level-2 Macro Pixel Intensity Data",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l2",
     "instrument": "HIT",
     "mission": "IMAP",
@@ -70674,7 +70814,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l2/2026/12/imap_hit_l2_macropixel-intensity_20261206_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l2/2026/12/imap_hit_l2_macropixel-intensity_20261206_v001.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l2/2026/12/imap_hit_l2_macropixel-intensity_20261207_v001.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l2/2026/12/imap_hit_l2_macropixel-intensity_20261208_v001.0001.cdf"
       }
     ]
   },
@@ -70809,7 +70959,7 @@
     ],
     "logical_source": "imap_hit_l2_standard-intensity",
     "logical_source_description": "IMAP Mission HIT Instrument Level-2 Standard Intensity Data",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l2",
     "instrument": "HIT",
     "mission": "IMAP",
@@ -72959,7 +73109,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l2/2026/12/imap_hit_l2_standard-intensity_20261206_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l2/2026/12/imap_hit_l2_standard-intensity_20261206_v001.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l2/2026/12/imap_hit_l2_standard-intensity_20261207_v001.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l2/2026/12/imap_hit_l2_standard-intensity_20261208_v001.0001.cdf"
       }
     ]
   },
@@ -73094,7 +73254,7 @@
     ],
     "logical_source": "imap_hit_l2_summed-intensity",
     "logical_source_description": "IMAP Mission HIT Instrument Level-2 Summed Intensity Data",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l2",
     "instrument": "HIT",
     "mission": "IMAP",
@@ -75244,7 +75404,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l2/2026/12/imap_hit_l2_summed-intensity_20261206_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l2/2026/12/imap_hit_l2_summed-intensity_20261206_v001.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l2/2026/12/imap_hit_l2_summed-intensity_20261207_v001.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l2/2026/12/imap_hit_l2_summed-intensity_20261208_v001.0001.cdf"
       }
     ]
   },
@@ -75309,7 +75479,7 @@
     ],
     "logical_source": "imap_hit_l3_direct-events",
     "logical_source_description": "IMAP Mission HIT Instrument Level-3 Direct Event Science Data",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l3",
     "instrument": "HIT",
     "mission": "IMAP",
@@ -77459,7 +77629,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l3/2026/12/imap_hit_l3_direct-events_20261206_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l3/2026/12/imap_hit_l3_direct-events_20261206_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l3/2026/12/imap_hit_l3_direct-events_20261207_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hit/l3/2026/12/imap_hit_l3_direct-events_20261208_v002.0001.cdf"
       }
     ]
   },
@@ -79962,7 +80142,7 @@
     ],
     "logical_source": "imap_idex_l2a_sci-10days",
     "logical_source_description": "IMAP Mission IDEX Instrument Level-2A 10-Day Data",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l2a",
     "instrument": "IDEX",
     "mission": "IMAP",
@@ -80177,7 +80357,7 @@
       {
         "start_time": "2026-11-26T00:00:00+00:00",
         "end_time": "2026-11-27T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/idex/l2a/2026/11/imap_idex_l2a_sci-10days_20261126_v003.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/idex/l2a/2026/11/imap_idex_l2a_sci-10days_20261126_v003.0002.cdf"
       }
     ]
   },
@@ -80235,7 +80415,7 @@
     ],
     "logical_source": "imap_idex_l2b_sci-10days",
     "logical_source_description": "IMAP Mission IDEX Instrument Level-2B 10-Day Data",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l2b",
     "instrument": "IDEX",
     "mission": "IMAP",
@@ -80450,7 +80630,7 @@
       {
         "start_time": "2026-11-26T00:00:00+00:00",
         "end_time": "2026-11-27T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/idex/l2b/2026/11/imap_idex_l2b_sci-10days_20261126_v003.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/idex/l2b/2026/11/imap_idex_l2b_sci-10days_20261126_v003.0002.cdf"
       }
     ]
   },
@@ -80598,7 +80778,7 @@
     ],
     "logical_source": "imap_idex_l2c_rectangular-map-10days",
     "logical_source_description": "IMAP Mission IDEX Instrument Level-2C Rectangular Map 10-Day Data",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l2c",
     "instrument": "IDEX",
     "mission": "IMAP",
@@ -80813,7 +80993,7 @@
       {
         "start_time": "2026-11-26T00:00:00+00:00",
         "end_time": "2026-11-27T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/idex/l2c/2026/11/imap_idex_l2c_rectangular-map-10days_20261126_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/idex/l2c/2026/11/imap_idex_l2c_rectangular-map-10days_20261126_v002.0002.cdf"
       }
     ]
   },
@@ -106297,7 +106477,7 @@
     ],
     "logical_source": "imap_swapi_l2_sci",
     "logical_source_description": "IMAP Mission SWAPI Instrument Level-2 Science Data",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l2",
     "instrument": "SWAPI",
     "mission": "IMAP",
@@ -108242,7 +108422,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l2/2026/12/imap_swapi_l2_sci_20261206_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l2/2026/12/imap_swapi_l2_sci_20261206_v001.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l2/2026/12/imap_swapi_l2_sci_20261207_v001.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l2/2026/12/imap_swapi_l2_sci_20261208_v001.0001.cdf"
       }
     ]
   },
@@ -114242,7 +114432,7 @@
     ],
     "logical_source": "imap_swapi_l3b_combined",
     "logical_source_description": "IMAP Mission SWAPI Instrument Combined VDF and Differential Flux",
-    "generation_date": "2026-12-07",
+    "generation_date": "2026-12-08",
     "data_level": "l3b",
     "instrument": "SWAPI",
     "mission": "IMAP",
@@ -116187,7 +116377,17 @@
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3b/2026/12/imap_swapi_l3b_combined_20261206_v001.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3b/2026/12/imap_swapi_l3b_combined_20261206_v001.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-07T00:00:00+00:00",
+        "end_time": "2026-12-08T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3b/2026/12/imap_swapi_l3b_combined_20261207_v001.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-08T00:00:00+00:00",
+        "end_time": "2026-12-09T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3b/2026/12/imap_swapi_l3b_combined_20261208_v001.0001.cdf"
       }
     ]
   },
