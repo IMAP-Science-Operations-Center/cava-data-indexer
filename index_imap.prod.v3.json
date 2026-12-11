@@ -71120,6 +71120,294 @@
   {
     "variables": [
       {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Hi45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Hi45 H Spectral Index, HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Hi45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Hi45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Hi45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Hi"
+      }
+    ],
+    "logical_source": "imap_hi_l3_h45-spx-h-hf-sp-anti-hae-4deg-1yr",
+    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Anti-Ram, HAE, Rectangular 4 degree, 12 Month Map",
+    "generation_date": "2026-12-10",
+    "data_level": "l3",
+    "instrument": "IMAP-Hi",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2024/12/imap_hi_l3_h45-spx-h-hf-sp-anti-hae-4deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h45-spx-h-hf-sp-anti-hae-4deg-1yr_20251225_v001.0004.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Hi45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Hi45 H Spectral Index, HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Hi45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Hi45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Hi45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Hi"
+      }
+    ],
+    "logical_source": "imap_hi_l3_h45-spx-h-hf-sp-anti-hae-6deg-1yr",
+    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Anti-Ram, HAE, Rectangular 6 degree, 12 Month Map",
+    "generation_date": "2026-12-10",
+    "data_level": "l3",
+    "instrument": "IMAP-Hi",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2024/12/imap_hi_l3_h45-spx-h-hf-sp-anti-hae-6deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h45-spx-h-hf-sp-anti-hae-6deg-1yr_20251225_v001.0004.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Hi45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Hi45 H Spectral Index, HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Hi45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Hi45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Hi45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Hi"
+      }
+    ],
+    "logical_source": "imap_hi_l3_h45-spx-h-hf-sp-ram-hae-4deg-1yr",
+    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Ram, HAE, Rectangular 4 degree, 12 Month Map",
+    "generation_date": "2026-12-10",
+    "data_level": "l3",
+    "instrument": "IMAP-Hi",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2024/12/imap_hi_l3_h45-spx-h-hf-sp-ram-hae-4deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h45-spx-h-hf-sp-ram-hae-4deg-1yr_20251225_v001.0004.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Hi45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Hi45 H Spectral Index, HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Hi45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Hi45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Hi45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Hi"
+      }
+    ],
+    "logical_source": "imap_hi_l3_h45-spx-h-hf-sp-ram-hae-6deg-1yr",
+    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Ram, HAE, Rectangular 6 degree, 12 Month Map",
+    "generation_date": "2026-12-10",
+    "data_level": "l3",
+    "instrument": "IMAP-Hi",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2024/12/imap_hi_l3_h45-spx-h-hf-sp-ram-hae-6deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h45-spx-h-hf-sp-ram-hae-6deg-1yr_20251225_v001.0004.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
         "variable_name": "ena_intensity_stat_uncert",
         "catalog_description": "IMAP Hi90 H Inten Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
         "display_type": "map_image",
@@ -71632,6 +71920,294 @@
   {
     "variables": [
       {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Hi90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Hi90 H Spectral Index, HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Hi90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Hi90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Hi90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Hi"
+      }
+    ],
+    "logical_source": "imap_hi_l3_h90-spx-h-hf-sp-anti-hae-4deg-1yr",
+    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Anti-Ram, HAE, Rectangular 4 degree, 12 Month Map",
+    "generation_date": "2026-12-10",
+    "data_level": "l3",
+    "instrument": "IMAP-Hi",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2024/12/imap_hi_l3_h90-spx-h-hf-sp-anti-hae-4deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h90-spx-h-hf-sp-anti-hae-4deg-1yr_20251225_v001.0004.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Hi90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Hi90 H Spectral Index, HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Hi90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Hi90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Hi90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Hi"
+      }
+    ],
+    "logical_source": "imap_hi_l3_h90-spx-h-hf-sp-anti-hae-6deg-1yr",
+    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Anti-Ram, HAE, Rectangular 6 degree, 12 Month Map",
+    "generation_date": "2026-12-10",
+    "data_level": "l3",
+    "instrument": "IMAP-Hi",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2024/12/imap_hi_l3_h90-spx-h-hf-sp-anti-hae-6deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h90-spx-h-hf-sp-anti-hae-6deg-1yr_20251225_v001.0004.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Hi90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Hi90 H Spectral Index, HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Hi90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Hi90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Hi90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Hi"
+      }
+    ],
+    "logical_source": "imap_hi_l3_h90-spx-h-hf-sp-ram-hae-4deg-1yr",
+    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Ram, HAE, Rectangular 4 degree, 12 Month Map",
+    "generation_date": "2026-12-10",
+    "data_level": "l3",
+    "instrument": "IMAP-Hi",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2024/12/imap_hi_l3_h90-spx-h-hf-sp-ram-hae-4deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h90-spx-h-hf-sp-ram-hae-4deg-1yr_20251225_v001.0004.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Hi90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Hi90 H Spectral Index, HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Hi90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Hi90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Hi90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Hi"
+      }
+    ],
+    "logical_source": "imap_hi_l3_h90-spx-h-hf-sp-ram-hae-6deg-1yr",
+    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Ram, HAE, Rectangular 6 degree, 12 Month Map",
+    "generation_date": "2026-12-10",
+    "data_level": "l3",
+    "instrument": "IMAP-Hi",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2024/12/imap_hi_l3_h90-spx-h-hf-sp-ram-hae-6deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h90-spx-h-hf-sp-ram-hae-6deg-1yr_20251225_v001.0004.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
         "variable_name": "ena_intensity_stat_uncert",
         "catalog_description": "IMAP Hi Combined H Inten Stat. Unc., HAE Helio Frame, No Surv Corr, Full Spin, 4 deg, 1 Yr",
         "display_type": "map_image",
@@ -71872,6 +72448,150 @@
   {
     "variables": [
       {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Hi Combined H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Hi Combined H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Hi Combined H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Hi Combined H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Hi Combined H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Hi"
+      }
+    ],
+    "logical_source": "imap_hi_l3_hic-spx-h-hf-sp-full-hae-4deg-1yr",
+    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 12 Month Map",
+    "generation_date": "2026-12-10",
+    "data_level": "l3",
+    "instrument": "IMAP-Hi",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2024/12/imap_hi_l3_hic-spx-h-hf-sp-full-hae-4deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_hic-spx-h-hf-sp-full-hae-4deg-1yr_20251225_v001.0005.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Hi Combined H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Hi Combined H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Hi Combined H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Hi Combined H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Hi Combined H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Hi"
+      }
+    ],
+    "logical_source": "imap_hi_l3_hic-spx-h-hf-sp-full-hae-6deg-1yr",
+    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 12 Month Map",
+    "generation_date": "2026-12-10",
+    "data_level": "l3",
+    "instrument": "IMAP-Hi",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2024/12/imap_hi_l3_hic-spx-h-hf-sp-full-hae-6deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_hic-spx-h-hf-sp-full-hae-6deg-1yr_20251225_v001.0005.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
         "variable_name": "ena_intensity_stat_uncert",
         "catalog_description": "IMAP Hi45 H Inten Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
         "display_type": "map_image",
@@ -72004,6 +72724,160 @@
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2026/06/imap_hi_l3_h45-ena-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0015.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Hi45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Hi45 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Hi45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Hi45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Hi45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Hi"
+      }
+    ],
+    "logical_source": "imap_hi_l3_h45-spx-h-hf-sp-full-hae-4deg-6mo",
+    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 6 Month Map",
+    "generation_date": "2026-12-10",
+    "data_level": "l3",
+    "instrument": "IMAP-Hi",
+    "mission": "IMAP",
+    "file_cadence": "six_month_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2025-06-25T00:00:00+00:00",
+        "end_time": "2025-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/06/imap_hi_l3_h45-spx-h-hf-sp-full-hae-4deg-6mo_20250625_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-06-25T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h45-spx-h-hf-sp-full-hae-4deg-6mo_20251225_v001.0004.cdf"
+      },
+      {
+        "start_time": "2026-06-25T00:00:00+00:00",
+        "end_time": "2026-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2026/06/imap_hi_l3_h45-spx-h-hf-sp-full-hae-4deg-6mo_20260625_v001.0004.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Hi45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Hi45 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Hi45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Hi45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Hi45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Hi"
+      }
+    ],
+    "logical_source": "imap_hi_l3_h45-spx-h-hf-sp-full-hae-6deg-6mo",
+    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 6 Month Map",
+    "generation_date": "2026-12-10",
+    "data_level": "l3",
+    "instrument": "IMAP-Hi",
+    "mission": "IMAP",
+    "file_cadence": "six_month_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2025-06-25T00:00:00+00:00",
+        "end_time": "2025-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/06/imap_hi_l3_h45-spx-h-hf-sp-full-hae-6deg-6mo_20250625_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-06-25T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h45-spx-h-hf-sp-full-hae-6deg-6mo_20251225_v001.0004.cdf"
+      },
+      {
+        "start_time": "2026-06-25T00:00:00+00:00",
+        "end_time": "2026-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2026/06/imap_hi_l3_h45-spx-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0004.cdf"
       }
     ]
   },
@@ -72287,552 +73161,6 @@
     "variables": [
       {
         "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Hi45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Hi45 H Spectral Index, HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Hi45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Hi45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Hi45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Hi"
-      }
-    ],
-    "logical_source": "imap_hi_l3_h45-spx-h-hf-sp-anti-hae-4deg-1yr",
-    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Anti-Ram, HAE, Rectangular 4 degree, 12 Month Map",
-    "generation_date": "2026-12-10",
-    "data_level": "l3",
-    "instrument": "IMAP-Hi",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h45-spx-h-hf-sp-anti-hae-4deg-1yr_20251225_v001.0004.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Hi45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Hi45 H Spectral Index, HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Hi45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Hi45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Hi45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Hi"
-      }
-    ],
-    "logical_source": "imap_hi_l3_h45-spx-h-hf-sp-anti-hae-6deg-1yr",
-    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Anti-Ram, HAE, Rectangular 6 degree, 12 Month Map",
-    "generation_date": "2026-12-10",
-    "data_level": "l3",
-    "instrument": "IMAP-Hi",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h45-spx-h-hf-sp-anti-hae-6deg-1yr_20251225_v001.0004.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Hi45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Hi45 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Hi45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Hi45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Hi45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Hi"
-      }
-    ],
-    "logical_source": "imap_hi_l3_h45-spx-h-hf-sp-full-hae-4deg-6mo",
-    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 6 Month Map",
-    "generation_date": "2026-12-10",
-    "data_level": "l3",
-    "instrument": "IMAP-Hi",
-    "mission": "IMAP",
-    "file_cadence": "six_month_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h45-spx-h-hf-sp-full-hae-4deg-6mo_20251225_v001.0004.cdf"
-      },
-      {
-        "start_time": "2026-06-25T00:00:00+00:00",
-        "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2026/06/imap_hi_l3_h45-spx-h-hf-sp-full-hae-4deg-6mo_20260625_v001.0004.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Hi45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Hi45 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Hi45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Hi45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Hi45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Hi"
-      }
-    ],
-    "logical_source": "imap_hi_l3_h45-spx-h-hf-sp-full-hae-6deg-6mo",
-    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 6 Month Map",
-    "generation_date": "2026-12-10",
-    "data_level": "l3",
-    "instrument": "IMAP-Hi",
-    "mission": "IMAP",
-    "file_cadence": "six_month_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h45-spx-h-hf-sp-full-hae-6deg-6mo_20251225_v001.0004.cdf"
-      },
-      {
-        "start_time": "2026-06-25T00:00:00+00:00",
-        "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2026/06/imap_hi_l3_h45-spx-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0004.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Hi45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Hi45 H Spectral Index, HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Hi45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Hi45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Hi45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Hi"
-      }
-    ],
-    "logical_source": "imap_hi_l3_h45-spx-h-hf-sp-ram-hae-4deg-1yr",
-    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Ram, HAE, Rectangular 4 degree, 12 Month Map",
-    "generation_date": "2026-12-10",
-    "data_level": "l3",
-    "instrument": "IMAP-Hi",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h45-spx-h-hf-sp-ram-hae-4deg-1yr_20251225_v001.0004.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Hi45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Hi45 H Spectral Index, HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Hi45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Hi45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Hi45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Hi"
-      }
-    ],
-    "logical_source": "imap_hi_l3_h45-spx-h-hf-sp-ram-hae-6deg-1yr",
-    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Ram, HAE, Rectangular 6 degree, 12 Month Map",
-    "generation_date": "2026-12-10",
-    "data_level": "l3",
-    "instrument": "IMAP-Hi",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h45-spx-h-hf-sp-ram-hae-6deg-1yr_20251225_v001.0004.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Hi90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Hi90 H Spectral Index, HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Hi90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Hi90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Hi90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Hi"
-      }
-    ],
-    "logical_source": "imap_hi_l3_h90-spx-h-hf-sp-anti-hae-4deg-1yr",
-    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Anti-Ram, HAE, Rectangular 4 degree, 12 Month Map",
-    "generation_date": "2026-12-10",
-    "data_level": "l3",
-    "instrument": "IMAP-Hi",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h90-spx-h-hf-sp-anti-hae-4deg-1yr_20251225_v001.0004.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Hi90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Hi90 H Spectral Index, HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Hi90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Hi90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Hi90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Anti, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Hi"
-      }
-    ],
-    "logical_source": "imap_hi_l3_h90-spx-h-hf-sp-anti-hae-6deg-1yr",
-    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Anti-Ram, HAE, Rectangular 6 degree, 12 Month Map",
-    "generation_date": "2026-12-10",
-    "data_level": "l3",
-    "instrument": "IMAP-Hi",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h90-spx-h-hf-sp-anti-hae-6deg-1yr_20251225_v001.0004.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
         "catalog_description": "IMAP Hi90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
         "display_type": "map_image",
         "var_type": "data",
@@ -72889,6 +73217,11 @@
     "file_cadence": "six_month_map",
     "version": "",
     "file_timeranges": [
+      {
+        "start_time": "2025-06-25T00:00:00+00:00",
+        "end_time": "2025-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/06/imap_hi_l3_h90-spx-h-hf-sp-full-hae-4deg-6mo_20250625_v001.0001.cdf"
+      },
       {
         "start_time": "2025-12-25T00:00:00+00:00",
         "end_time": "2026-06-25T15:00:00+00:00",
@@ -72962,6 +73295,11 @@
     "version": "",
     "file_timeranges": [
       {
+        "start_time": "2025-06-25T00:00:00+00:00",
+        "end_time": "2025-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/06/imap_hi_l3_h90-spx-h-hf-sp-full-hae-6deg-6mo_20250625_v001.0001.cdf"
+      },
+      {
         "start_time": "2025-12-25T00:00:00+00:00",
         "end_time": "2026-06-25T15:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h90-spx-h-hf-sp-full-hae-6deg-6mo_20251225_v001.0004.cdf"
@@ -72970,274 +73308,6 @@
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2026/06/imap_hi_l3_h90-spx-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0004.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Hi90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Hi90 H Spectral Index, HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Hi90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Hi90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Hi90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Hi"
-      }
-    ],
-    "logical_source": "imap_hi_l3_h90-spx-h-hf-sp-ram-hae-4deg-1yr",
-    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Ram, HAE, Rectangular 4 degree, 12 Month Map",
-    "generation_date": "2026-12-10",
-    "data_level": "l3",
-    "instrument": "IMAP-Hi",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h90-spx-h-hf-sp-ram-hae-4deg-1yr_20251225_v001.0004.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Hi90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Hi90 H Spectral Index, HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Hi90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Hi90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Hi90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Ram, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Hi"
-      }
-    ],
-    "logical_source": "imap_hi_l3_h90-spx-h-hf-sp-ram-hae-6deg-1yr",
-    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Ram, HAE, Rectangular 6 degree, 12 Month Map",
-    "generation_date": "2026-12-10",
-    "data_level": "l3",
-    "instrument": "IMAP-Hi",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_h90-spx-h-hf-sp-ram-hae-6deg-1yr_20251225_v001.0004.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Hi Combined H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Hi Combined H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Hi Combined H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Hi Combined H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Hi Combined H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Hi"
-      }
-    ],
-    "logical_source": "imap_hi_l3_hic-spx-h-hf-sp-full-hae-4deg-1yr",
-    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 12 Month Map",
-    "generation_date": "2026-12-10",
-    "data_level": "l3",
-    "instrument": "IMAP-Hi",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_hic-spx-h-hf-sp-full-hae-4deg-1yr_20251225_v001.0005.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Hi Combined H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Hi Combined H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Hi Combined H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Hi Combined H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Hi Combined H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Hi (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Hi"
-      }
-    ],
-    "logical_source": "imap_hi_l3_hic-spx-h-hf-sp-full-hae-6deg-1yr",
-    "logical_source_description": "IMAP Mission IMAP-Hi Instrument Level 3 Hi Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 12 Month Map",
-    "generation_date": "2026-12-10",
-    "data_level": "l3",
-    "instrument": "IMAP-Hi",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/hi/l3/2025/12/imap_hi_l3_hic-spx-h-hf-sp-full-hae-6deg-1yr_20251225_v001.0005.cdf"
       }
     ]
   },
@@ -134172,6 +134242,222 @@
   {
     "variables": [
       {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra45 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-1yr",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 12 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2024/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-1yr_20251225_v001.0010.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra45 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-1yr",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 12 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2024/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-1yr_20251225_v001.0010.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra45 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-1yr",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 12 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2024/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-1yr_20251225_v001.0010.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
         "variable_name": "ena_intensity_stat_uncert",
         "catalog_description": "IMAP Ultra90 H Inten Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
         "display_type": "map_image",
@@ -134556,6 +134842,222 @@
   {
     "variables": [
       {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra90 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-1yr",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 12 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2024/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-1yr_20251225_v001.0010.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra90 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-1yr",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 12 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2024/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-1yr_20251225_v001.0010.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra90 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-1yr",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 12 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2024/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-1yr_20251225_v001.0010.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
         "variable_name": "ena_intensity_stat_uncert",
         "catalog_description": "IMAP Ultra Combined H Inten Stat. Unc., HAE Helio Frame, No Surv Corr, Full Spin, 2 deg, 1 Yr",
         "display_type": "map_image",
@@ -134910,6 +135412,222 @@
         "start_time": "2025-12-25T00:00:00+00:00",
         "end_time": "2026-12-25T06:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-ena-h-hf-sp-full-hae-6deg-1yr_20251225_v001.0011.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra Combined H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra Combined H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra Combined H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra Combined H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra Combined H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-1yr",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 12 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2024/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-1yr_20251225_v001.0005.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra Combined H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra Combined H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra Combined H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra Combined H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra Combined H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-1yr",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 12 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2024/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-1yr_20251225_v001.0005.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra Combined H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra Combined H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra Combined H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra Combined H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra Combined H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-1yr",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 12 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "one_year_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2024-12-25T00:00:00+00:00",
+        "end_time": "2025-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2024/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-1yr_20241225_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-12-25T06:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-1yr_20251225_v001.0005.cdf"
       }
     ]
   },
@@ -135330,6 +136048,237 @@
   {
     "variables": [
       {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra45 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-6mo",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 6 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "six_month_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2025-06-25T00:00:00+00:00",
+        "end_time": "2025-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/06/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-6mo_20250625_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-06-25T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-6mo_20251225_v001.0004.cdf"
+      },
+      {
+        "start_time": "2026-06-25T00:00:00+00:00",
+        "end_time": "2026-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-6mo_20260625_v001.0010.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra45 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-6mo",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 6 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "six_month_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2025-06-25T00:00:00+00:00",
+        "end_time": "2025-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/06/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-6mo_20250625_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-06-25T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-6mo_20251225_v001.0004.cdf"
+      },
+      {
+        "start_time": "2026-06-25T00:00:00+00:00",
+        "end_time": "2026-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-6mo_20260625_v001.0010.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra45 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-6mo",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 6 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "six_month_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2025-06-25T00:00:00+00:00",
+        "end_time": "2025-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/06/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-6mo_20250625_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-06-25T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-6mo_20251225_v001.0004.cdf"
+      },
+      {
+        "start_time": "2026-06-25T00:00:00+00:00",
+        "end_time": "2026-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0010.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
         "variable_name": "ena_intensity_stat_uncert",
         "catalog_description": "IMAP Ultra90 H Inten Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
         "display_type": "map_image",
@@ -135744,6 +136693,237 @@
   {
     "variables": [
       {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra90 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-6mo",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 6 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "six_month_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2025-06-25T00:00:00+00:00",
+        "end_time": "2025-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/06/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-6mo_20250625_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-06-25T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-6mo_20251225_v001.0004.cdf"
+      },
+      {
+        "start_time": "2026-06-25T00:00:00+00:00",
+        "end_time": "2026-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-6mo_20260625_v001.0010.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra90 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-6mo",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 6 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "six_month_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2025-06-25T00:00:00+00:00",
+        "end_time": "2025-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/06/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-6mo_20250625_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-06-25T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-6mo_20251225_v001.0004.cdf"
+      },
+      {
+        "start_time": "2026-06-25T00:00:00+00:00",
+        "end_time": "2026-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-6mo_20260625_v001.0010.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra90 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-6mo",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 6 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "six_month_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2025-06-25T00:00:00+00:00",
+        "end_time": "2025-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/06/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-6mo_20250625_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-06-25T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-6mo_20251225_v001.0004.cdf"
+      },
+      {
+        "start_time": "2026-06-25T00:00:00+00:00",
+        "end_time": "2026-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0010.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
         "variable_name": "ena_intensity_stat_uncert",
         "catalog_description": "IMAP Ultra Combined H Inten Stat. Unc., HAE Helio Frame, No Surv Corr, Full Spin, 2 deg, 6 Mon",
         "display_type": "map_image",
@@ -136128,6 +137308,237 @@
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_ulc-ena-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0011.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra Combined H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra Combined H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra Combined H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra Combined H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra Combined H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-6mo",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 6 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "six_month_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2025-06-25T00:00:00+00:00",
+        "end_time": "2025-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/06/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-6mo_20250625_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-06-25T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-6mo_20251225_v001.0004.cdf"
+      },
+      {
+        "start_time": "2026-06-25T00:00:00+00:00",
+        "end_time": "2026-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-6mo_20260625_v001.0005.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra Combined H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra Combined H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra Combined H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra Combined H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra Combined H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-6mo",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 6 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "six_month_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2025-06-25T00:00:00+00:00",
+        "end_time": "2025-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/06/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-6mo_20250625_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-06-25T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-6mo_20251225_v001.0004.cdf"
+      },
+      {
+        "start_time": "2026-06-25T00:00:00+00:00",
+        "end_time": "2026-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-6mo_20260625_v001.0005.cdf"
+      }
+    ]
+  },
+  {
+    "variables": [
+      {
+        "variable_name": "ena_spectral_index_chisq",
+        "catalog_description": "IMAP Ultra Combined H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index chi-sq"
+      },
+      {
+        "variable_name": "ena_spectral_index",
+        "catalog_description": "IMAP Ultra Combined H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "spectral index"
+      },
+      {
+        "variable_name": "ena_spectral_scalar_stat_uncert",
+        "catalog_description": "IMAP Ultra Combined H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "ena_spectral_scalar",
+        "catalog_description": "IMAP Ultra Combined H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "cm -2 s -1 sr -1 keV -1",
+        "axis_label": "Spectral scalar"
+      },
+      {
+        "variable_name": "ena_spectral_index_stat_uncert",
+        "catalog_description": "IMAP Ultra Combined H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": " ",
+        "axis_label": "Statistical unc."
+      },
+      {
+        "variable_name": "quality_flags",
+        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
+        "display_type": "map_image",
+        "var_type": "data",
+        "units": "0: okay; nonzero: caution",
+        "axis_label": "Quality flags for Ultra"
+      }
+    ],
+    "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-6mo",
+    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 6 Month Map",
+    "generation_date": "2026-12-11",
+    "data_level": "l3",
+    "instrument": "IMAP-Ultra",
+    "mission": "IMAP",
+    "file_cadence": "six_month_map",
+    "version": "",
+    "file_timeranges": [
+      {
+        "start_time": "2025-06-25T00:00:00+00:00",
+        "end_time": "2025-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/06/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-6mo_20250625_v001.0001.cdf"
+      },
+      {
+        "start_time": "2025-12-25T00:00:00+00:00",
+        "end_time": "2026-06-25T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-6mo_20251225_v001.0004.cdf"
+      },
+      {
+        "start_time": "2026-06-25T00:00:00+00:00",
+        "end_time": "2026-12-24T15:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0005.cdf"
       }
     ]
   },
@@ -138309,1257 +139720,6 @@
         "start_time": "2026-09-25T00:00:00+00:00",
         "end_time": "2026-12-25T07:30:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-3mo_20260925_v001.0011.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra45 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-1yr",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 12 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-1yr_20251225_v001.0010.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra45 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-6mo",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 6 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "six_month_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-6mo_20251225_v001.0004.cdf"
-      },
-      {
-        "start_time": "2026-06-25T00:00:00+00:00",
-        "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-6mo_20260625_v001.0010.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra45 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-1yr",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 12 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-1yr_20251225_v001.0010.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra45 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-6mo",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 6 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "six_month_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-6mo_20251225_v001.0004.cdf"
-      },
-      {
-        "start_time": "2026-06-25T00:00:00+00:00",
-        "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-6mo_20260625_v001.0010.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra45 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-1yr",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 12 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-1yr_20251225_v001.0010.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra45 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra45 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra45 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra45 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra45 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-6mo",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 6 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "six_month_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-6mo_20251225_v001.0004.cdf"
-      },
-      {
-        "start_time": "2026-06-25T00:00:00+00:00",
-        "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0010.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra90 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-1yr",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 12 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-1yr_20251225_v001.0010.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra90 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-6mo",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 6 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "six_month_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-6mo_20251225_v001.0004.cdf"
-      },
-      {
-        "start_time": "2026-06-25T00:00:00+00:00",
-        "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-6mo_20260625_v001.0010.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra90 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-1yr",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 12 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-1yr_20251225_v001.0010.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra90 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-6mo",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 6 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "six_month_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-6mo_20251225_v001.0004.cdf"
-      },
-      {
-        "start_time": "2026-06-25T00:00:00+00:00",
-        "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-6mo_20260625_v001.0010.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra90 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-1yr",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 12 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-1yr_20251225_v001.0010.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra90 H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra90 H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra90 H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra90 H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra90 H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-6mo",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 6 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "six_month_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-6mo_20251225_v001.0004.cdf"
-      },
-      {
-        "start_time": "2026-06-25T00:00:00+00:00",
-        "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0010.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra Combined H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra Combined H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra Combined H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra Combined H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra Combined H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-1yr",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 12 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-1yr_20251225_v001.0005.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra Combined H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra Combined H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra Combined H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra Combined H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra Combined H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 2 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-6mo",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 6 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "six_month_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-6mo_20251225_v001.0004.cdf"
-      },
-      {
-        "start_time": "2026-06-25T00:00:00+00:00",
-        "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-6mo_20260625_v001.0005.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra Combined H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra Combined H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra Combined H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra Combined H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra Combined H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-1yr",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 12 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-1yr_20251225_v001.0005.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra Combined H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra Combined H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra Combined H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra Combined H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra Combined H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 4 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-6mo",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 6 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "six_month_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-6mo_20251225_v001.0004.cdf"
-      },
-      {
-        "start_time": "2026-06-25T00:00:00+00:00",
-        "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-6mo_20260625_v001.0005.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra Combined H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra Combined H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra Combined H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra Combined H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra Combined H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 1 Yr",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-1yr",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 12 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "one_year_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-1yr_20251225_v001.0005.cdf"
-      }
-    ]
-  },
-  {
-    "variables": [
-      {
-        "variable_name": "ena_spectral_index_chisq",
-        "catalog_description": "IMAP Ultra Combined H Spectral Index Chisq, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index chi-sq"
-      },
-      {
-        "variable_name": "ena_spectral_index",
-        "catalog_description": "IMAP Ultra Combined H Spectral Index, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "spectral index"
-      },
-      {
-        "variable_name": "ena_spectral_scalar_stat_uncert",
-        "catalog_description": "IMAP Ultra Combined H Spectral Scalar Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "ena_spectral_scalar",
-        "catalog_description": "IMAP Ultra Combined H Spectral Scalar, HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "cm -2 s -1 sr -1 keV -1",
-        "axis_label": "Spectral scalar"
-      },
-      {
-        "variable_name": "ena_spectral_index_stat_uncert",
-        "catalog_description": "IMAP Ultra Combined H Spectral Stat. Unc., HAE Helio Frame, Surv Corr, Full Spin, 6 deg, 6 Mon",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": " ",
-        "axis_label": "Statistical unc."
-      },
-      {
-        "variable_name": "quality_flags",
-        "catalog_description": "Quality flags for Ultra (caution required if nonzero)",
-        "display_type": "map_image",
-        "var_type": "data",
-        "units": "0: okay; nonzero: caution",
-        "axis_label": "Quality flags for Ultra"
-      }
-    ],
-    "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-6mo",
-    "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 6 Month Map",
-    "generation_date": "2026-12-11",
-    "data_level": "l3",
-    "instrument": "IMAP-Ultra",
-    "mission": "IMAP",
-    "file_cadence": "six_month_map",
-    "version": "",
-    "file_timeranges": [
-      {
-        "start_time": "2025-12-25T00:00:00+00:00",
-        "end_time": "2026-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-6mo_20251225_v001.0004.cdf"
-      },
-      {
-        "start_time": "2026-06-25T00:00:00+00:00",
-        "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0005.cdf"
       }
     ]
   }
