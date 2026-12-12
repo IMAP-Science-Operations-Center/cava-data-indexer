@@ -42266,6 +42266,11 @@
         "start_time": "2026-12-09T00:00:00+00:00",
         "end_time": "2026-12-10T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_hi-pitch-angle_20261209_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-10T00:00:00+00:00",
+        "end_time": "2026-12-11T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/codice/l3b/2026/12/imap_codice_l3b_hi-pitch-angle_20261210_v002.0001.cdf"
       }
     ]
   },
@@ -111650,6 +111655,11 @@
         "start_time": "2026-12-09T00:00:00+00:00",
         "end_time": "2026-12-10T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/12/imap_swapi_l3a_alpha-sw_20261209_v003.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-10T00:00:00+00:00",
+        "end_time": "2026-12-11T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/12/imap_swapi_l3a_alpha-sw_20261210_v003.0001.cdf"
       }
     ]
   },
@@ -120133,7 +120143,7 @@
     ],
     "logical_source": "imap_swe_l3_sci",
     "logical_source_description": "IMAP Mission SWE Instrument Level-3 Science Data",
-    "generation_date": "2026-12-11",
+    "generation_date": "2026-12-12",
     "data_level": "l3",
     "instrument": "SWE",
     "mission": "IMAP",
@@ -122078,12 +122088,17 @@
       {
         "start_time": "2026-12-08T00:00:00+00:00",
         "end_time": "2026-12-09T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261208_v002.0002.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261208_v002.0003.cdf"
       },
       {
         "start_time": "2026-12-09T00:00:00+00:00",
         "end_time": "2026-12-10T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261209_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261209_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-10T00:00:00+00:00",
+        "end_time": "2026-12-11T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261210_v002.0001.cdf"
       }
     ]
   },
