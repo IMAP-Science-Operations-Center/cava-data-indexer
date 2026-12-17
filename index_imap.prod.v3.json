@@ -96909,7 +96909,7 @@
     ],
     "logical_source": "imap_mag_l2_norm-dsrf",
     "logical_source_description": "IMAP Mission MAG Normal Rate Instrument Level-2 Data in Despun Spacecraft Reference Frame",
-    "generation_date": "2026-12-14",
+    "generation_date": "2026-12-17",
     "data_level": "l2",
     "instrument": "MAG",
     "mission": "IMAP",
@@ -98955,6 +98955,36 @@
         "start_time": "2026-11-29T00:00:00+00:00",
         "end_time": "2026-11-30T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/11/imap_mag_l2_norm-dsrf_20261129_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-11-30T00:00:00+00:00",
+        "end_time": "2026-12-01T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/11/imap_mag_l2_norm-dsrf_20261130_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-01T00:00:00+00:00",
+        "end_time": "2026-12-02T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-dsrf_20261201_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-02T00:00:00+00:00",
+        "end_time": "2026-12-03T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-dsrf_20261202_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-03T00:00:00+00:00",
+        "end_time": "2026-12-04T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-dsrf_20261203_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-04T00:00:00+00:00",
+        "end_time": "2026-12-05T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-dsrf_20261204_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-05T00:00:00+00:00",
+        "end_time": "2026-12-06T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-dsrf_20261205_v002.0001.cdf"
       }
     ]
   },
@@ -99003,7 +99033,7 @@
     ],
     "logical_source": "imap_mag_l2_norm-gse",
     "logical_source_description": "IMAP Mission MAG Normal Rate Instrument Level-2 Data in Geocentric Solar Ecliptic Reference Frame",
-    "generation_date": "2026-12-14",
+    "generation_date": "2026-12-17",
     "data_level": "l2",
     "instrument": "MAG",
     "mission": "IMAP",
@@ -101049,6 +101079,36 @@
         "start_time": "2026-11-29T00:00:00+00:00",
         "end_time": "2026-11-30T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/11/imap_mag_l2_norm-gse_20261129_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-11-30T00:00:00+00:00",
+        "end_time": "2026-12-01T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/11/imap_mag_l2_norm-gse_20261130_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-01T00:00:00+00:00",
+        "end_time": "2026-12-02T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-gse_20261201_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-02T00:00:00+00:00",
+        "end_time": "2026-12-03T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-gse_20261202_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-03T00:00:00+00:00",
+        "end_time": "2026-12-04T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-gse_20261203_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-04T00:00:00+00:00",
+        "end_time": "2026-12-05T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-gse_20261204_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-05T00:00:00+00:00",
+        "end_time": "2026-12-06T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-gse_20261205_v002.0001.cdf"
       }
     ]
   },
@@ -101097,7 +101157,7 @@
     ],
     "logical_source": "imap_mag_l2_norm-gsm",
     "logical_source_description": "IMAP Mission MAG Normal Rate Instrument Level-2 Data in Geocentric Solar Magnetospheric Reference Frame",
-    "generation_date": "2026-12-14",
+    "generation_date": "2026-12-17",
     "data_level": "l2",
     "instrument": "MAG",
     "mission": "IMAP",
@@ -103143,6 +103203,36 @@
         "start_time": "2026-11-29T00:00:00+00:00",
         "end_time": "2026-11-30T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/11/imap_mag_l2_norm-gsm_20261129_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-11-30T00:00:00+00:00",
+        "end_time": "2026-12-01T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/11/imap_mag_l2_norm-gsm_20261130_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-01T00:00:00+00:00",
+        "end_time": "2026-12-02T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-gsm_20261201_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-02T00:00:00+00:00",
+        "end_time": "2026-12-03T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-gsm_20261202_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-03T00:00:00+00:00",
+        "end_time": "2026-12-04T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-gsm_20261203_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-04T00:00:00+00:00",
+        "end_time": "2026-12-05T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-gsm_20261204_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-05T00:00:00+00:00",
+        "end_time": "2026-12-06T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-gsm_20261205_v002.0001.cdf"
       }
     ]
   },
@@ -103191,7 +103281,7 @@
     ],
     "logical_source": "imap_mag_l2_norm-rtn",
     "logical_source_description": "IMAP Mission MAG Normal Rate Instrument Level-2 Data in Radial-Tangential-Normal Reference Frame",
-    "generation_date": "2026-12-14",
+    "generation_date": "2026-12-17",
     "data_level": "l2",
     "instrument": "MAG",
     "mission": "IMAP",
@@ -105237,6 +105327,36 @@
         "start_time": "2026-11-29T00:00:00+00:00",
         "end_time": "2026-11-30T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/11/imap_mag_l2_norm-rtn_20261129_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-11-30T00:00:00+00:00",
+        "end_time": "2026-12-01T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/11/imap_mag_l2_norm-rtn_20261130_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-01T00:00:00+00:00",
+        "end_time": "2026-12-02T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-rtn_20261201_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-02T00:00:00+00:00",
+        "end_time": "2026-12-03T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-rtn_20261202_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-03T00:00:00+00:00",
+        "end_time": "2026-12-04T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-rtn_20261203_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-04T00:00:00+00:00",
+        "end_time": "2026-12-05T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-rtn_20261204_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-05T00:00:00+00:00",
+        "end_time": "2026-12-06T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-rtn_20261205_v002.0001.cdf"
       }
     ]
   },
@@ -105285,7 +105405,7 @@
     ],
     "logical_source": "imap_mag_l2_norm-srf",
     "logical_source_description": "IMAP Mission MAG Normal Rate Instrument Level-2 Data in Spacecraft Reference Frame",
-    "generation_date": "2026-12-14",
+    "generation_date": "2026-12-17",
     "data_level": "l2",
     "instrument": "MAG",
     "mission": "IMAP",
@@ -107331,6 +107451,36 @@
         "start_time": "2026-11-29T00:00:00+00:00",
         "end_time": "2026-11-30T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/11/imap_mag_l2_norm-srf_20261129_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-11-30T00:00:00+00:00",
+        "end_time": "2026-12-01T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/11/imap_mag_l2_norm-srf_20261130_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-01T00:00:00+00:00",
+        "end_time": "2026-12-02T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-srf_20261201_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-02T00:00:00+00:00",
+        "end_time": "2026-12-03T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-srf_20261202_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-03T00:00:00+00:00",
+        "end_time": "2026-12-04T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-srf_20261203_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-04T00:00:00+00:00",
+        "end_time": "2026-12-05T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-srf_20261204_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-05T00:00:00+00:00",
+        "end_time": "2026-12-06T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/mag/l2/2026/12/imap_mag_l2_norm-srf_20261205_v002.0001.cdf"
       }
     ]
   },
