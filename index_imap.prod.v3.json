@@ -118623,7 +118623,7 @@
     ],
     "logical_source": "imap_swapi_l2_sci",
     "logical_source_description": "IMAP Mission SWAPI Instrument Level-2 Science Data",
-    "generation_date": "2026-12-18",
+    "generation_date": "2026-12-20",
     "data_level": "l2",
     "instrument": "SWAPI",
     "mission": "IMAP",
@@ -120624,6 +120624,11 @@
         "start_time": "2026-12-17T00:00:00+00:00",
         "end_time": "2026-12-18T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l2/2026/12/imap_swapi_l2_sci_20261217_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-20T00:00:00+00:00",
+        "end_time": "2026-12-21T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l2/2026/12/imap_swapi_l2_sci_20261220_v002.0001.cdf"
       }
     ]
   },
@@ -126838,7 +126843,7 @@
     ],
     "logical_source": "imap_swapi_l3b_combined",
     "logical_source_description": "IMAP Mission SWAPI Instrument Combined VDF and Differential Flux",
-    "generation_date": "2026-12-18",
+    "generation_date": "2026-12-20",
     "data_level": "l3b",
     "instrument": "SWAPI",
     "mission": "IMAP",
@@ -128839,6 +128844,11 @@
         "start_time": "2026-12-17T00:00:00+00:00",
         "end_time": "2026-12-18T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3b/2026/12/imap_swapi_l3b_combined_20261217_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-20T00:00:00+00:00",
+        "end_time": "2026-12-21T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3b/2026/12/imap_swapi_l3b_combined_20261220_v002.0001.cdf"
       }
     ]
   },
