@@ -119073,7 +119073,7 @@
     ],
     "logical_source": "imap_swapi_l2_sci",
     "logical_source_description": "IMAP Mission SWAPI Instrument Level-2 Science Data",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l2",
     "instrument": "SWAPI",
     "mission": "IMAP",
@@ -121089,6 +121089,11 @@
         "start_time": "2026-12-20T00:00:00+00:00",
         "end_time": "2026-12-21T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l2/2026/12/imap_swapi_l2_sci_20261220_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-21T00:00:00+00:00",
+        "end_time": "2026-12-22T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l2/2026/12/imap_swapi_l2_sci_20261221_v002.0001.cdf"
       }
     ]
   },
@@ -121466,722 +121471,722 @@
       {
         "start_time": "2026-01-12T00:00:00+00:00",
         "end_time": "2026-01-13T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260112_v004.0018.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260112_v004.0019.cdf"
       },
       {
         "start_time": "2026-01-13T00:00:00+00:00",
         "end_time": "2026-01-14T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260113_v004.0027.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260113_v004.0028.cdf"
       },
       {
         "start_time": "2026-01-14T00:00:00+00:00",
         "end_time": "2026-01-15T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260114_v004.0025.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260114_v004.0026.cdf"
       },
       {
         "start_time": "2026-01-15T00:00:00+00:00",
         "end_time": "2026-01-16T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260115_v004.0026.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260115_v004.0027.cdf"
       },
       {
         "start_time": "2026-01-16T00:00:00+00:00",
         "end_time": "2026-01-17T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260116_v004.0025.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260116_v004.0026.cdf"
       },
       {
         "start_time": "2026-01-17T00:00:00+00:00",
         "end_time": "2026-01-18T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260117_v004.0023.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260117_v004.0024.cdf"
       },
       {
         "start_time": "2026-01-18T00:00:00+00:00",
         "end_time": "2026-01-19T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260118_v004.0025.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260118_v004.0026.cdf"
       },
       {
         "start_time": "2026-01-19T00:00:00+00:00",
         "end_time": "2026-01-20T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260119_v004.0026.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260119_v004.0027.cdf"
       },
       {
         "start_time": "2026-01-20T00:00:00+00:00",
         "end_time": "2026-01-21T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260120_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260120_v004.0025.cdf"
       },
       {
         "start_time": "2026-01-21T00:00:00+00:00",
         "end_time": "2026-01-22T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260121_v004.0023.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260121_v004.0024.cdf"
       },
       {
         "start_time": "2026-01-22T00:00:00+00:00",
         "end_time": "2026-01-23T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260122_v004.0027.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260122_v004.0028.cdf"
       },
       {
         "start_time": "2026-01-23T00:00:00+00:00",
         "end_time": "2026-01-24T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260123_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260123_v004.0025.cdf"
       },
       {
         "start_time": "2026-01-24T00:00:00+00:00",
         "end_time": "2026-01-25T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260124_v004.0025.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260124_v004.0026.cdf"
       },
       {
         "start_time": "2026-01-25T00:00:00+00:00",
         "end_time": "2026-01-26T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260125_v004.0026.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260125_v004.0027.cdf"
       },
       {
         "start_time": "2026-01-26T00:00:00+00:00",
         "end_time": "2026-01-27T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260126_v004.0026.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260126_v004.0027.cdf"
       },
       {
         "start_time": "2026-01-27T00:00:00+00:00",
         "end_time": "2026-01-28T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260127_v004.0023.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260127_v004.0024.cdf"
       },
       {
         "start_time": "2026-01-28T00:00:00+00:00",
         "end_time": "2026-01-29T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260128_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260128_v004.0025.cdf"
       },
       {
         "start_time": "2026-01-29T00:00:00+00:00",
         "end_time": "2026-01-30T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260129_v004.0026.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260129_v004.0027.cdf"
       },
       {
         "start_time": "2026-01-30T00:00:00+00:00",
         "end_time": "2026-01-31T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260130_v004.0022.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260130_v004.0023.cdf"
       },
       {
         "start_time": "2026-01-31T00:00:00+00:00",
         "end_time": "2026-02-01T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260131_v004.0026.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/01/imap_swapi_l3a_alpha-sw_20260131_v004.0027.cdf"
       },
       {
         "start_time": "2026-02-01T00:00:00+00:00",
         "end_time": "2026-02-02T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260201_v004.0022.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260201_v004.0023.cdf"
       },
       {
         "start_time": "2026-02-02T00:00:00+00:00",
         "end_time": "2026-02-03T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260202_v004.0025.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260202_v004.0026.cdf"
       },
       {
         "start_time": "2026-02-03T00:00:00+00:00",
         "end_time": "2026-02-04T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260203_v004.0023.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260203_v004.0024.cdf"
       },
       {
         "start_time": "2026-02-04T00:00:00+00:00",
         "end_time": "2026-02-05T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260204_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260204_v004.0025.cdf"
       },
       {
         "start_time": "2026-02-05T00:00:00+00:00",
         "end_time": "2026-02-06T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260205_v004.0023.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260205_v004.0024.cdf"
       },
       {
         "start_time": "2026-02-06T00:00:00+00:00",
         "end_time": "2026-02-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260206_v004.0025.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260206_v004.0026.cdf"
       },
       {
         "start_time": "2026-02-07T00:00:00+00:00",
         "end_time": "2026-02-08T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260207_v004.0022.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260207_v004.0023.cdf"
       },
       {
         "start_time": "2026-02-08T00:00:00+00:00",
         "end_time": "2026-02-09T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260208_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260208_v004.0025.cdf"
       },
       {
         "start_time": "2026-02-09T00:00:00+00:00",
         "end_time": "2026-02-10T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260209_v004.0025.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260209_v004.0026.cdf"
       },
       {
         "start_time": "2026-02-10T00:00:00+00:00",
         "end_time": "2026-02-11T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260210_v004.0025.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260210_v004.0026.cdf"
       },
       {
         "start_time": "2026-02-11T00:00:00+00:00",
         "end_time": "2026-02-12T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260211_v004.0021.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260211_v004.0022.cdf"
       },
       {
         "start_time": "2026-02-12T00:00:00+00:00",
         "end_time": "2026-02-13T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260212_v004.0023.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260212_v004.0024.cdf"
       },
       {
         "start_time": "2026-02-13T00:00:00+00:00",
         "end_time": "2026-02-14T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260213_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260213_v004.0025.cdf"
       },
       {
         "start_time": "2026-02-14T00:00:00+00:00",
         "end_time": "2026-02-15T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260214_v004.0022.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260214_v004.0023.cdf"
       },
       {
         "start_time": "2026-02-15T00:00:00+00:00",
         "end_time": "2026-02-16T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260215_v004.0021.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260215_v004.0022.cdf"
       },
       {
         "start_time": "2026-02-16T00:00:00+00:00",
         "end_time": "2026-02-17T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260216_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260216_v004.0025.cdf"
       },
       {
         "start_time": "2026-02-17T00:00:00+00:00",
         "end_time": "2026-02-18T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260217_v004.0022.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260217_v004.0023.cdf"
       },
       {
         "start_time": "2026-02-18T00:00:00+00:00",
         "end_time": "2026-02-19T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260218_v004.0023.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260218_v004.0024.cdf"
       },
       {
         "start_time": "2026-02-19T00:00:00+00:00",
         "end_time": "2026-02-20T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260219_v004.0023.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260219_v004.0024.cdf"
       },
       {
         "start_time": "2026-02-20T00:00:00+00:00",
         "end_time": "2026-02-21T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260220_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260220_v004.0025.cdf"
       },
       {
         "start_time": "2026-02-21T00:00:00+00:00",
         "end_time": "2026-02-22T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260221_v004.0020.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260221_v004.0021.cdf"
       },
       {
         "start_time": "2026-02-22T00:00:00+00:00",
         "end_time": "2026-02-23T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260222_v004.0020.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260222_v004.0021.cdf"
       },
       {
         "start_time": "2026-02-23T00:00:00+00:00",
         "end_time": "2026-02-24T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260223_v004.0022.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260223_v004.0023.cdf"
       },
       {
         "start_time": "2026-02-24T00:00:00+00:00",
         "end_time": "2026-02-25T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260224_v004.0021.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260224_v004.0022.cdf"
       },
       {
         "start_time": "2026-02-25T00:00:00+00:00",
         "end_time": "2026-02-26T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260225_v004.0022.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260225_v004.0023.cdf"
       },
       {
         "start_time": "2026-02-26T00:00:00+00:00",
         "end_time": "2026-02-27T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260226_v004.0025.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260226_v004.0026.cdf"
       },
       {
         "start_time": "2026-02-27T00:00:00+00:00",
         "end_time": "2026-02-28T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260227_v004.0025.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260227_v004.0026.cdf"
       },
       {
         "start_time": "2026-02-28T00:00:00+00:00",
         "end_time": "2026-03-01T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260228_v004.0023.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/02/imap_swapi_l3a_alpha-sw_20260228_v004.0024.cdf"
       },
       {
         "start_time": "2026-03-01T00:00:00+00:00",
         "end_time": "2026-03-02T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260301_v004.0021.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260301_v004.0022.cdf"
       },
       {
         "start_time": "2026-03-02T00:00:00+00:00",
         "end_time": "2026-03-03T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260302_v004.0025.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260302_v004.0026.cdf"
       },
       {
         "start_time": "2026-03-03T00:00:00+00:00",
         "end_time": "2026-03-04T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260303_v004.0022.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260303_v004.0023.cdf"
       },
       {
         "start_time": "2026-03-04T00:00:00+00:00",
         "end_time": "2026-03-05T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260304_v004.0026.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260304_v004.0027.cdf"
       },
       {
         "start_time": "2026-03-05T00:00:00+00:00",
         "end_time": "2026-03-06T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260305_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260305_v004.0025.cdf"
       },
       {
         "start_time": "2026-03-06T00:00:00+00:00",
         "end_time": "2026-03-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260306_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260306_v004.0025.cdf"
       },
       {
         "start_time": "2026-03-07T00:00:00+00:00",
         "end_time": "2026-03-08T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260307_v004.0023.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260307_v004.0024.cdf"
       },
       {
         "start_time": "2026-03-08T00:00:00+00:00",
         "end_time": "2026-03-09T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260308_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260308_v004.0025.cdf"
       },
       {
         "start_time": "2026-03-09T00:00:00+00:00",
         "end_time": "2026-03-10T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260309_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260309_v004.0025.cdf"
       },
       {
         "start_time": "2026-03-10T00:00:00+00:00",
         "end_time": "2026-03-11T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260310_v004.0022.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260310_v004.0023.cdf"
       },
       {
         "start_time": "2026-03-11T00:00:00+00:00",
         "end_time": "2026-03-12T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260311_v004.0021.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260311_v004.0022.cdf"
       },
       {
         "start_time": "2026-03-12T00:00:00+00:00",
         "end_time": "2026-03-13T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260312_v004.0025.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260312_v004.0026.cdf"
       },
       {
         "start_time": "2026-03-13T00:00:00+00:00",
         "end_time": "2026-03-14T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260313_v004.0023.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260313_v004.0024.cdf"
       },
       {
         "start_time": "2026-03-14T00:00:00+00:00",
         "end_time": "2026-03-15T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260314_v004.0025.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260314_v004.0026.cdf"
       },
       {
         "start_time": "2026-03-15T00:00:00+00:00",
         "end_time": "2026-03-16T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260315_v004.0025.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260315_v004.0026.cdf"
       },
       {
         "start_time": "2026-03-16T00:00:00+00:00",
         "end_time": "2026-03-17T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260316_v004.0025.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260316_v004.0026.cdf"
       },
       {
         "start_time": "2026-03-17T00:00:00+00:00",
         "end_time": "2026-03-18T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260317_v004.0023.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260317_v004.0024.cdf"
       },
       {
         "start_time": "2026-03-18T00:00:00+00:00",
         "end_time": "2026-03-19T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260318_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260318_v004.0025.cdf"
       },
       {
         "start_time": "2026-03-19T00:00:00+00:00",
         "end_time": "2026-03-20T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260319_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260319_v004.0025.cdf"
       },
       {
         "start_time": "2026-03-20T00:00:00+00:00",
         "end_time": "2026-03-21T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260320_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260320_v004.0025.cdf"
       },
       {
         "start_time": "2026-03-21T00:00:00+00:00",
         "end_time": "2026-03-22T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260321_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260321_v004.0025.cdf"
       },
       {
         "start_time": "2026-03-22T00:00:00+00:00",
         "end_time": "2026-03-23T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260322_v004.0024.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260322_v004.0025.cdf"
       },
       {
         "start_time": "2026-03-23T00:00:00+00:00",
         "end_time": "2026-03-24T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260323_v004.0026.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260323_v004.0027.cdf"
       },
       {
         "start_time": "2026-03-24T00:00:00+00:00",
         "end_time": "2026-03-25T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260324_v004.0020.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260324_v004.0021.cdf"
       },
       {
         "start_time": "2026-03-25T00:00:00+00:00",
         "end_time": "2026-03-26T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260325_v004.0062.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260325_v004.0063.cdf"
       },
       {
         "start_time": "2026-03-26T00:00:00+00:00",
         "end_time": "2026-03-27T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260326_v004.0068.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260326_v004.0069.cdf"
       },
       {
         "start_time": "2026-03-27T00:00:00+00:00",
         "end_time": "2026-03-28T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260327_v004.0068.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260327_v004.0069.cdf"
       },
       {
         "start_time": "2026-03-28T00:00:00+00:00",
         "end_time": "2026-03-29T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260328_v004.0069.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260328_v004.0070.cdf"
       },
       {
         "start_time": "2026-03-29T00:00:00+00:00",
         "end_time": "2026-03-30T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260329_v004.0067.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260329_v004.0068.cdf"
       },
       {
         "start_time": "2026-03-30T00:00:00+00:00",
         "end_time": "2026-03-31T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260330_v004.0071.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260330_v004.0072.cdf"
       },
       {
         "start_time": "2026-03-31T00:00:00+00:00",
         "end_time": "2026-04-01T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260331_v004.0069.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/03/imap_swapi_l3a_alpha-sw_20260331_v004.0070.cdf"
       },
       {
         "start_time": "2026-04-01T00:00:00+00:00",
         "end_time": "2026-04-02T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260401_v004.0070.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260401_v004.0071.cdf"
       },
       {
         "start_time": "2026-04-02T00:00:00+00:00",
         "end_time": "2026-04-03T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260402_v004.0069.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260402_v004.0070.cdf"
       },
       {
         "start_time": "2026-04-03T00:00:00+00:00",
         "end_time": "2026-04-04T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260403_v004.0068.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260403_v004.0069.cdf"
       },
       {
         "start_time": "2026-04-04T00:00:00+00:00",
         "end_time": "2026-04-05T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260404_v004.0066.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260404_v004.0067.cdf"
       },
       {
         "start_time": "2026-04-05T00:00:00+00:00",
         "end_time": "2026-04-06T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260405_v004.0071.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260405_v004.0072.cdf"
       },
       {
         "start_time": "2026-04-06T00:00:00+00:00",
         "end_time": "2026-04-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260406_v004.0067.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260406_v004.0068.cdf"
       },
       {
         "start_time": "2026-04-07T00:00:00+00:00",
         "end_time": "2026-04-08T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260407_v004.0069.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260407_v004.0070.cdf"
       },
       {
         "start_time": "2026-04-08T00:00:00+00:00",
         "end_time": "2026-04-09T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260408_v004.0067.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260408_v004.0068.cdf"
       },
       {
         "start_time": "2026-04-09T00:00:00+00:00",
         "end_time": "2026-04-10T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260409_v004.0066.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260409_v004.0067.cdf"
       },
       {
         "start_time": "2026-04-10T00:00:00+00:00",
         "end_time": "2026-04-11T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260410_v004.0070.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260410_v004.0071.cdf"
       },
       {
         "start_time": "2026-04-11T00:00:00+00:00",
         "end_time": "2026-04-12T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260411_v004.0067.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260411_v004.0068.cdf"
       },
       {
         "start_time": "2026-04-12T00:00:00+00:00",
         "end_time": "2026-04-13T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260412_v004.0067.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260412_v004.0068.cdf"
       },
       {
         "start_time": "2026-04-13T00:00:00+00:00",
         "end_time": "2026-04-14T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260413_v004.0065.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260413_v004.0066.cdf"
       },
       {
         "start_time": "2026-04-14T00:00:00+00:00",
         "end_time": "2026-04-15T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260414_v004.0070.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260414_v004.0071.cdf"
       },
       {
         "start_time": "2026-04-15T00:00:00+00:00",
         "end_time": "2026-04-16T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260415_v004.0066.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260415_v004.0067.cdf"
       },
       {
         "start_time": "2026-04-16T00:00:00+00:00",
         "end_time": "2026-04-17T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260416_v004.0071.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260416_v004.0072.cdf"
       },
       {
         "start_time": "2026-04-17T00:00:00+00:00",
         "end_time": "2026-04-18T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260417_v004.0069.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260417_v004.0070.cdf"
       },
       {
         "start_time": "2026-04-18T00:00:00+00:00",
         "end_time": "2026-04-19T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260418_v004.0069.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260418_v004.0070.cdf"
       },
       {
         "start_time": "2026-04-19T00:00:00+00:00",
         "end_time": "2026-04-20T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260419_v004.0068.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260419_v004.0069.cdf"
       },
       {
         "start_time": "2026-04-20T00:00:00+00:00",
         "end_time": "2026-04-21T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260420_v004.0069.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260420_v004.0070.cdf"
       },
       {
         "start_time": "2026-04-21T00:00:00+00:00",
         "end_time": "2026-04-22T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260421_v004.0067.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260421_v004.0068.cdf"
       },
       {
         "start_time": "2026-04-22T00:00:00+00:00",
         "end_time": "2026-04-23T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260422_v004.0064.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260422_v004.0065.cdf"
       },
       {
         "start_time": "2026-04-23T00:00:00+00:00",
         "end_time": "2026-04-24T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260423_v004.0066.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260423_v004.0067.cdf"
       },
       {
         "start_time": "2026-04-24T00:00:00+00:00",
         "end_time": "2026-04-25T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260424_v004.0064.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260424_v004.0065.cdf"
       },
       {
         "start_time": "2026-04-25T00:00:00+00:00",
         "end_time": "2026-04-26T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260425_v004.0068.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260425_v004.0069.cdf"
       },
       {
         "start_time": "2026-04-26T00:00:00+00:00",
         "end_time": "2026-04-27T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260426_v004.0067.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260426_v004.0068.cdf"
       },
       {
         "start_time": "2026-04-27T00:00:00+00:00",
         "end_time": "2026-04-28T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260427_v004.0069.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260427_v004.0070.cdf"
       },
       {
         "start_time": "2026-04-28T00:00:00+00:00",
         "end_time": "2026-04-29T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260428_v004.0067.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260428_v004.0068.cdf"
       },
       {
         "start_time": "2026-04-29T00:00:00+00:00",
         "end_time": "2026-04-30T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260429_v004.0068.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260429_v004.0069.cdf"
       },
       {
         "start_time": "2026-04-30T00:00:00+00:00",
         "end_time": "2026-05-01T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260430_v004.0068.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/04/imap_swapi_l3a_alpha-sw_20260430_v004.0069.cdf"
       },
       {
         "start_time": "2026-05-01T00:00:00+00:00",
         "end_time": "2026-05-02T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260501_v004.0066.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260501_v004.0067.cdf"
       },
       {
         "start_time": "2026-05-02T00:00:00+00:00",
         "end_time": "2026-05-03T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260502_v004.0063.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260502_v004.0064.cdf"
       },
       {
         "start_time": "2026-05-03T00:00:00+00:00",
         "end_time": "2026-05-04T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260503_v004.0062.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260503_v004.0063.cdf"
       },
       {
         "start_time": "2026-05-04T00:00:00+00:00",
         "end_time": "2026-05-05T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260504_v004.0066.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260504_v004.0067.cdf"
       },
       {
         "start_time": "2026-05-05T00:00:00+00:00",
         "end_time": "2026-05-06T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260505_v004.0064.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260505_v004.0065.cdf"
       },
       {
         "start_time": "2026-05-06T00:00:00+00:00",
         "end_time": "2026-05-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260506_v004.0062.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260506_v004.0063.cdf"
       },
       {
         "start_time": "2026-05-07T00:00:00+00:00",
         "end_time": "2026-05-08T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260507_v004.0066.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260507_v004.0067.cdf"
       },
       {
         "start_time": "2026-05-08T00:00:00+00:00",
         "end_time": "2026-05-09T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260508_v004.0064.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260508_v004.0065.cdf"
       },
       {
         "start_time": "2026-05-09T00:00:00+00:00",
         "end_time": "2026-05-10T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260509_v004.0065.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260509_v004.0066.cdf"
       },
       {
         "start_time": "2026-05-10T00:00:00+00:00",
         "end_time": "2026-05-11T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260510_v004.0057.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260510_v004.0058.cdf"
       },
       {
         "start_time": "2026-05-11T00:00:00+00:00",
         "end_time": "2026-05-12T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260511_v004.0066.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260511_v004.0067.cdf"
       },
       {
         "start_time": "2026-05-12T00:00:00+00:00",
         "end_time": "2026-05-13T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260512_v004.0045.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260512_v004.0046.cdf"
       },
       {
         "start_time": "2026-05-13T00:00:00+00:00",
         "end_time": "2026-05-14T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260513_v004.0047.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260513_v004.0048.cdf"
       },
       {
         "start_time": "2026-05-14T00:00:00+00:00",
         "end_time": "2026-05-15T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260514_v004.0046.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260514_v004.0047.cdf"
       },
       {
         "start_time": "2026-05-15T00:00:00+00:00",
         "end_time": "2026-05-16T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260515_v004.0046.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260515_v004.0047.cdf"
       },
       {
         "start_time": "2026-05-16T00:00:00+00:00",
         "end_time": "2026-05-17T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260516_v004.0046.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260516_v004.0047.cdf"
       },
       {
         "start_time": "2026-05-17T00:00:00+00:00",
         "end_time": "2026-05-18T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260517_v004.0046.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260517_v004.0047.cdf"
       },
       {
         "start_time": "2026-05-18T00:00:00+00:00",
         "end_time": "2026-05-19T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260518_v004.0047.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260518_v004.0048.cdf"
       },
       {
         "start_time": "2026-05-19T00:00:00+00:00",
         "end_time": "2026-05-20T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260519_v004.0045.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260519_v004.0046.cdf"
       },
       {
         "start_time": "2026-05-20T00:00:00+00:00",
         "end_time": "2026-05-21T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260520_v004.0047.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260520_v004.0048.cdf"
       },
       {
         "start_time": "2026-05-21T00:00:00+00:00",
         "end_time": "2026-05-22T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260521_v004.0046.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260521_v004.0047.cdf"
       },
       {
         "start_time": "2026-05-22T00:00:00+00:00",
         "end_time": "2026-05-23T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260522_v004.0047.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260522_v004.0048.cdf"
       },
       {
         "start_time": "2026-05-23T00:00:00+00:00",
         "end_time": "2026-05-24T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260523_v004.0046.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260523_v004.0047.cdf"
       },
       {
         "start_time": "2026-05-24T00:00:00+00:00",
         "end_time": "2026-05-25T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260524_v004.0047.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260524_v004.0048.cdf"
       },
       {
         "start_time": "2026-05-25T00:00:00+00:00",
         "end_time": "2026-05-26T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260525_v004.0047.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260525_v004.0048.cdf"
       },
       {
         "start_time": "2026-05-26T00:00:00+00:00",
         "end_time": "2026-05-27T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260526_v004.0043.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260526_v004.0044.cdf"
       },
       {
         "start_time": "2026-05-27T00:00:00+00:00",
         "end_time": "2026-05-28T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260527_v004.0044.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260527_v004.0045.cdf"
       },
       {
         "start_time": "2026-05-28T00:00:00+00:00",
         "end_time": "2026-05-29T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260528_v004.0043.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260528_v004.0044.cdf"
       },
       {
         "start_time": "2026-05-29T00:00:00+00:00",
         "end_time": "2026-05-30T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260529_v004.0044.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260529_v004.0045.cdf"
       },
       {
         "start_time": "2026-05-30T00:00:00+00:00",
         "end_time": "2026-05-31T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260530_v004.0042.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260530_v004.0043.cdf"
       },
       {
         "start_time": "2026-05-31T00:00:00+00:00",
         "end_time": "2026-06-01T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260531_v004.0022.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/05/imap_swapi_l3a_alpha-sw_20260531_v004.0023.cdf"
       },
       {
         "start_time": "2026-06-01T00:00:00+00:00",
         "end_time": "2026-06-02T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260601_v004.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260601_v004.0016.cdf"
       },
       {
         "start_time": "2026-06-02T00:00:00+00:00",
         "end_time": "2026-06-03T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260602_v004.0017.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260602_v004.0018.cdf"
       },
       {
         "start_time": "2026-06-03T00:00:00+00:00",
         "end_time": "2026-06-04T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260603_v004.0016.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260603_v004.0017.cdf"
       },
       {
         "start_time": "2026-06-04T00:00:00+00:00",
         "end_time": "2026-06-05T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260604_v004.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260604_v004.0016.cdf"
       },
       {
         "start_time": "2026-06-05T00:00:00+00:00",
@@ -122191,137 +122196,137 @@
       {
         "start_time": "2026-06-06T00:00:00+00:00",
         "end_time": "2026-06-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260606_v004.0016.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260606_v004.0017.cdf"
       },
       {
         "start_time": "2026-06-07T00:00:00+00:00",
         "end_time": "2026-06-08T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260607_v004.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260607_v004.0016.cdf"
       },
       {
         "start_time": "2026-06-08T00:00:00+00:00",
         "end_time": "2026-06-09T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260608_v004.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260608_v004.0016.cdf"
       },
       {
         "start_time": "2026-06-09T00:00:00+00:00",
         "end_time": "2026-06-10T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260609_v004.0017.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260609_v004.0018.cdf"
       },
       {
         "start_time": "2026-06-10T00:00:00+00:00",
         "end_time": "2026-06-11T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260610_v004.0016.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260610_v004.0017.cdf"
       },
       {
         "start_time": "2026-06-11T00:00:00+00:00",
         "end_time": "2026-06-12T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260611_v004.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260611_v004.0016.cdf"
       },
       {
         "start_time": "2026-06-12T00:00:00+00:00",
         "end_time": "2026-06-13T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260612_v004.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260612_v004.0016.cdf"
       },
       {
         "start_time": "2026-06-13T00:00:00+00:00",
         "end_time": "2026-06-14T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260613_v004.0016.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260613_v004.0017.cdf"
       },
       {
         "start_time": "2026-06-14T00:00:00+00:00",
         "end_time": "2026-06-15T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260614_v004.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260614_v004.0016.cdf"
       },
       {
         "start_time": "2026-06-15T00:00:00+00:00",
         "end_time": "2026-06-16T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260615_v004.0016.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260615_v004.0017.cdf"
       },
       {
         "start_time": "2026-06-16T00:00:00+00:00",
         "end_time": "2026-06-17T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260616_v004.0016.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260616_v004.0017.cdf"
       },
       {
         "start_time": "2026-06-17T00:00:00+00:00",
         "end_time": "2026-06-18T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260617_v004.0016.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260617_v004.0017.cdf"
       },
       {
         "start_time": "2026-06-18T00:00:00+00:00",
         "end_time": "2026-06-19T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260618_v004.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260618_v004.0016.cdf"
       },
       {
         "start_time": "2026-06-19T00:00:00+00:00",
         "end_time": "2026-06-20T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260619_v004.0019.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260619_v004.0020.cdf"
       },
       {
         "start_time": "2026-06-20T00:00:00+00:00",
         "end_time": "2026-06-21T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260620_v004.0017.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260620_v004.0018.cdf"
       },
       {
         "start_time": "2026-06-21T00:00:00+00:00",
         "end_time": "2026-06-22T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260621_v004.0011.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260621_v004.0012.cdf"
       },
       {
         "start_time": "2026-06-22T00:00:00+00:00",
         "end_time": "2026-06-23T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260622_v004.0011.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260622_v004.0012.cdf"
       },
       {
         "start_time": "2026-06-23T00:00:00+00:00",
         "end_time": "2026-06-24T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260623_v004.0016.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260623_v004.0017.cdf"
       },
       {
         "start_time": "2026-06-24T00:00:00+00:00",
         "end_time": "2026-06-25T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260624_v004.0031.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260624_v004.0032.cdf"
       },
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-06-26T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260625_v004.0044.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260625_v004.0045.cdf"
       },
       {
         "start_time": "2026-06-26T00:00:00+00:00",
         "end_time": "2026-06-27T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260626_v004.0040.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260626_v004.0041.cdf"
       },
       {
         "start_time": "2026-06-27T00:00:00+00:00",
         "end_time": "2026-06-28T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260627_v004.0044.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260627_v004.0045.cdf"
       },
       {
         "start_time": "2026-06-28T00:00:00+00:00",
         "end_time": "2026-06-29T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260628_v004.0034.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260628_v004.0035.cdf"
       },
       {
         "start_time": "2026-06-29T00:00:00+00:00",
         "end_time": "2026-06-30T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260629_v004.0042.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260629_v004.0043.cdf"
       },
       {
         "start_time": "2026-06-30T00:00:00+00:00",
         "end_time": "2026-07-01T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260630_v004.0032.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/06/imap_swapi_l3a_alpha-sw_20260630_v004.0033.cdf"
       },
       {
         "start_time": "2026-07-01T00:00:00+00:00",
         "end_time": "2026-07-02T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260701_v004.0030.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260701_v004.0031.cdf"
       },
       {
         "start_time": "2026-07-02T00:00:00+00:00",
         "end_time": "2026-07-03T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260702_v004.0027.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260702_v004.0028.cdf"
       },
       {
         "start_time": "2026-07-03T00:00:00+00:00",
@@ -122331,27 +122336,27 @@
       {
         "start_time": "2026-07-04T00:00:00+00:00",
         "end_time": "2026-07-05T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260704_v004.0021.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260704_v004.0022.cdf"
       },
       {
         "start_time": "2026-07-05T00:00:00+00:00",
         "end_time": "2026-07-06T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260705_v004.0017.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260705_v004.0018.cdf"
       },
       {
         "start_time": "2026-07-06T00:00:00+00:00",
         "end_time": "2026-07-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260706_v004.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260706_v004.0016.cdf"
       },
       {
         "start_time": "2026-07-07T00:00:00+00:00",
         "end_time": "2026-07-08T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260707_v004.0014.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260707_v004.0015.cdf"
       },
       {
         "start_time": "2026-07-08T00:00:00+00:00",
         "end_time": "2026-07-09T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260708_v004.0018.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260708_v004.0019.cdf"
       },
       {
         "start_time": "2026-07-09T00:00:00+00:00",
@@ -122361,57 +122366,57 @@
       {
         "start_time": "2026-07-10T00:00:00+00:00",
         "end_time": "2026-07-11T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260710_v004.0019.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260710_v004.0020.cdf"
       },
       {
         "start_time": "2026-07-11T00:00:00+00:00",
         "end_time": "2026-07-12T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260711_v004.0013.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260711_v004.0014.cdf"
       },
       {
         "start_time": "2026-07-12T00:00:00+00:00",
         "end_time": "2026-07-13T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260712_v004.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260712_v004.0011.cdf"
       },
       {
         "start_time": "2026-07-13T00:00:00+00:00",
         "end_time": "2026-07-14T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260713_v004.0017.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260713_v004.0018.cdf"
       },
       {
         "start_time": "2026-07-14T00:00:00+00:00",
         "end_time": "2026-07-15T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260714_v004.0013.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260714_v004.0014.cdf"
       },
       {
         "start_time": "2026-07-15T00:00:00+00:00",
         "end_time": "2026-07-16T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260715_v004.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260715_v004.0016.cdf"
       },
       {
         "start_time": "2026-07-16T00:00:00+00:00",
         "end_time": "2026-07-17T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260716_v004.0020.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260716_v004.0021.cdf"
       },
       {
         "start_time": "2026-07-17T00:00:00+00:00",
         "end_time": "2026-07-18T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260717_v004.0012.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260717_v004.0013.cdf"
       },
       {
         "start_time": "2026-07-18T00:00:00+00:00",
         "end_time": "2026-07-19T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260718_v004.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260718_v004.0016.cdf"
       },
       {
         "start_time": "2026-07-19T00:00:00+00:00",
         "end_time": "2026-07-20T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260719_v004.0014.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260719_v004.0015.cdf"
       },
       {
         "start_time": "2026-07-20T00:00:00+00:00",
         "end_time": "2026-07-21T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260720_v004.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260720_v004.0016.cdf"
       },
       {
         "start_time": "2026-07-21T00:00:00+00:00",
@@ -122426,52 +122431,52 @@
       {
         "start_time": "2026-07-23T00:00:00+00:00",
         "end_time": "2026-07-24T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260723_v004.0014.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260723_v004.0015.cdf"
       },
       {
         "start_time": "2026-07-24T00:00:00+00:00",
         "end_time": "2026-07-25T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260724_v004.0013.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260724_v004.0014.cdf"
       },
       {
         "start_time": "2026-07-25T00:00:00+00:00",
         "end_time": "2026-07-26T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260725_v004.0014.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260725_v004.0015.cdf"
       },
       {
         "start_time": "2026-07-26T00:00:00+00:00",
         "end_time": "2026-07-27T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260726_v004.0014.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260726_v004.0015.cdf"
       },
       {
         "start_time": "2026-07-27T00:00:00+00:00",
         "end_time": "2026-07-28T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260727_v004.0014.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260727_v004.0015.cdf"
       },
       {
         "start_time": "2026-07-28T00:00:00+00:00",
         "end_time": "2026-07-29T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260728_v004.0013.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260728_v004.0014.cdf"
       },
       {
         "start_time": "2026-07-29T00:00:00+00:00",
         "end_time": "2026-07-30T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260729_v004.0014.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260729_v004.0015.cdf"
       },
       {
         "start_time": "2026-07-30T00:00:00+00:00",
         "end_time": "2026-07-31T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260730_v004.0013.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260730_v004.0014.cdf"
       },
       {
         "start_time": "2026-07-31T00:00:00+00:00",
         "end_time": "2026-08-01T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260731_v004.0014.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/07/imap_swapi_l3a_alpha-sw_20260731_v004.0015.cdf"
       },
       {
         "start_time": "2026-08-01T00:00:00+00:00",
         "end_time": "2026-08-02T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260801_v004.0013.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260801_v004.0014.cdf"
       },
       {
         "start_time": "2026-08-02T00:00:00+00:00",
@@ -122486,22 +122491,22 @@
       {
         "start_time": "2026-08-04T00:00:00+00:00",
         "end_time": "2026-08-05T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260804_v004.0014.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260804_v004.0015.cdf"
       },
       {
         "start_time": "2026-08-05T00:00:00+00:00",
         "end_time": "2026-08-06T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260805_v004.0016.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260805_v004.0017.cdf"
       },
       {
         "start_time": "2026-08-06T00:00:00+00:00",
         "end_time": "2026-08-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260806_v004.0013.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260806_v004.0014.cdf"
       },
       {
         "start_time": "2026-08-07T00:00:00+00:00",
         "end_time": "2026-08-08T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260807_v004.0014.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260807_v004.0015.cdf"
       },
       {
         "start_time": "2026-08-08T00:00:00+00:00",
@@ -122516,92 +122521,92 @@
       {
         "start_time": "2026-08-10T00:00:00+00:00",
         "end_time": "2026-08-11T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260810_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260810_v004.0010.cdf"
       },
       {
         "start_time": "2026-08-11T00:00:00+00:00",
         "end_time": "2026-08-12T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260811_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260811_v004.0010.cdf"
       },
       {
         "start_time": "2026-08-12T00:00:00+00:00",
         "end_time": "2026-08-13T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260812_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260812_v004.0010.cdf"
       },
       {
         "start_time": "2026-08-13T00:00:00+00:00",
         "end_time": "2026-08-14T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260813_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260813_v004.0010.cdf"
       },
       {
         "start_time": "2026-08-14T00:00:00+00:00",
         "end_time": "2026-08-15T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260814_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260814_v004.0010.cdf"
       },
       {
         "start_time": "2026-08-15T00:00:00+00:00",
         "end_time": "2026-08-16T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260815_v004.0011.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260815_v004.0012.cdf"
       },
       {
         "start_time": "2026-08-16T00:00:00+00:00",
         "end_time": "2026-08-17T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260816_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260816_v004.0010.cdf"
       },
       {
         "start_time": "2026-08-17T00:00:00+00:00",
         "end_time": "2026-08-18T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260817_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260817_v004.0010.cdf"
       },
       {
         "start_time": "2026-08-18T00:00:00+00:00",
         "end_time": "2026-08-19T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260818_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260818_v004.0010.cdf"
       },
       {
         "start_time": "2026-08-19T00:00:00+00:00",
         "end_time": "2026-08-20T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260819_v004.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260819_v004.0011.cdf"
       },
       {
         "start_time": "2026-08-20T00:00:00+00:00",
         "end_time": "2026-08-21T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260820_v004.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260820_v004.0011.cdf"
       },
       {
         "start_time": "2026-08-21T00:00:00+00:00",
         "end_time": "2026-08-22T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260821_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260821_v004.0010.cdf"
       },
       {
         "start_time": "2026-08-22T00:00:00+00:00",
         "end_time": "2026-08-23T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260822_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260822_v004.0010.cdf"
       },
       {
         "start_time": "2026-08-23T00:00:00+00:00",
         "end_time": "2026-08-24T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260823_v004.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260823_v004.0011.cdf"
       },
       {
         "start_time": "2026-08-24T00:00:00+00:00",
         "end_time": "2026-08-25T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260824_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260824_v004.0010.cdf"
       },
       {
         "start_time": "2026-08-25T00:00:00+00:00",
         "end_time": "2026-08-26T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260825_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260825_v004.0010.cdf"
       },
       {
         "start_time": "2026-08-26T00:00:00+00:00",
         "end_time": "2026-08-27T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260826_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260826_v004.0010.cdf"
       },
       {
         "start_time": "2026-08-27T00:00:00+00:00",
         "end_time": "2026-08-28T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260827_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260827_v004.0010.cdf"
       },
       {
         "start_time": "2026-08-28T00:00:00+00:00",
@@ -122621,32 +122626,32 @@
       {
         "start_time": "2026-08-31T00:00:00+00:00",
         "end_time": "2026-09-01T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260831_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/08/imap_swapi_l3a_alpha-sw_20260831_v004.0010.cdf"
       },
       {
         "start_time": "2026-09-01T00:00:00+00:00",
         "end_time": "2026-09-02T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260901_v004.0012.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260901_v004.0013.cdf"
       },
       {
         "start_time": "2026-09-02T00:00:00+00:00",
         "end_time": "2026-09-03T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260902_v004.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260902_v004.0011.cdf"
       },
       {
         "start_time": "2026-09-03T00:00:00+00:00",
         "end_time": "2026-09-04T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260903_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260903_v004.0010.cdf"
       },
       {
         "start_time": "2026-09-04T00:00:00+00:00",
         "end_time": "2026-09-05T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260904_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260904_v004.0010.cdf"
       },
       {
         "start_time": "2026-09-05T00:00:00+00:00",
         "end_time": "2026-09-06T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260905_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260905_v004.0010.cdf"
       },
       {
         "start_time": "2026-09-06T00:00:00+00:00",
@@ -122671,12 +122676,12 @@
       {
         "start_time": "2026-09-10T00:00:00+00:00",
         "end_time": "2026-09-11T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260910_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260910_v004.0010.cdf"
       },
       {
         "start_time": "2026-09-11T00:00:00+00:00",
         "end_time": "2026-09-12T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260911_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260911_v004.0010.cdf"
       },
       {
         "start_time": "2026-09-12T00:00:00+00:00",
@@ -122706,7 +122711,7 @@
       {
         "start_time": "2026-09-17T00:00:00+00:00",
         "end_time": "2026-09-18T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260917_v004.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260917_v004.0010.cdf"
       },
       {
         "start_time": "2026-09-18T00:00:00+00:00",
@@ -122726,17 +122731,17 @@
       {
         "start_time": "2026-09-21T00:00:00+00:00",
         "end_time": "2026-09-22T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260921_v004.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260921_v004.0011.cdf"
       },
       {
         "start_time": "2026-09-22T00:00:00+00:00",
         "end_time": "2026-09-23T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260922_v004.0012.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260922_v004.0013.cdf"
       },
       {
         "start_time": "2026-09-23T00:00:00+00:00",
         "end_time": "2026-09-24T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260923_v004.0012.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260923_v004.0013.cdf"
       },
       {
         "start_time": "2026-09-24T00:00:00+00:00",
@@ -122761,7 +122766,7 @@
       {
         "start_time": "2026-09-28T00:00:00+00:00",
         "end_time": "2026-09-29T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260928_v004.0016.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/09/imap_swapi_l3a_alpha-sw_20260928_v004.0017.cdf"
       },
       {
         "start_time": "2026-09-29T00:00:00+00:00",
@@ -132164,7 +132169,7 @@
     ],
     "logical_source": "imap_swe_l3_sci",
     "logical_source_description": "IMAP Mission SWE Instrument Level-3 Science Data",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "SWE",
     "mission": "IMAP",
@@ -133479,7 +133484,7 @@
       {
         "start_time": "2026-08-03T00:00:00+00:00",
         "end_time": "2026-08-04T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/08/imap_swe_l3_sci_20260803_v002.0012.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/08/imap_swe_l3_sci_20260803_v002.0013.cdf"
       },
       {
         "start_time": "2026-08-04T00:00:00+00:00",
@@ -133509,7 +133514,7 @@
       {
         "start_time": "2026-08-09T00:00:00+00:00",
         "end_time": "2026-08-10T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/08/imap_swe_l3_sci_20260809_v002.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/08/imap_swe_l3_sci_20260809_v002.0010.cdf"
       },
       {
         "start_time": "2026-08-10T00:00:00+00:00",
@@ -133609,7 +133614,7 @@
       {
         "start_time": "2026-08-29T00:00:00+00:00",
         "end_time": "2026-08-30T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/08/imap_swe_l3_sci_20260829_v002.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/08/imap_swe_l3_sci_20260829_v002.0010.cdf"
       },
       {
         "start_time": "2026-08-30T00:00:00+00:00",
@@ -133654,7 +133659,7 @@
       {
         "start_time": "2026-09-07T00:00:00+00:00",
         "end_time": "2026-09-08T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/09/imap_swe_l3_sci_20260907_v002.0013.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/09/imap_swe_l3_sci_20260907_v002.0014.cdf"
       },
       {
         "start_time": "2026-09-08T00:00:00+00:00",
@@ -133679,12 +133684,12 @@
       {
         "start_time": "2026-09-12T00:00:00+00:00",
         "end_time": "2026-09-13T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/09/imap_swe_l3_sci_20260912_v002.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/09/imap_swe_l3_sci_20260912_v002.0010.cdf"
       },
       {
         "start_time": "2026-09-13T00:00:00+00:00",
         "end_time": "2026-09-14T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/09/imap_swe_l3_sci_20260913_v002.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/09/imap_swe_l3_sci_20260913_v002.0010.cdf"
       },
       {
         "start_time": "2026-09-14T00:00:00+00:00",
@@ -133694,12 +133699,12 @@
       {
         "start_time": "2026-09-15T00:00:00+00:00",
         "end_time": "2026-09-16T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/09/imap_swe_l3_sci_20260915_v002.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/09/imap_swe_l3_sci_20260915_v002.0011.cdf"
       },
       {
         "start_time": "2026-09-16T00:00:00+00:00",
         "end_time": "2026-09-17T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/09/imap_swe_l3_sci_20260916_v002.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/09/imap_swe_l3_sci_20260916_v002.0010.cdf"
       },
       {
         "start_time": "2026-09-17T00:00:00+00:00",
@@ -133789,7 +133794,7 @@
       {
         "start_time": "2026-10-04T00:00:00+00:00",
         "end_time": "2026-10-05T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261004_v002.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261004_v002.0010.cdf"
       },
       {
         "start_time": "2026-10-05T00:00:00+00:00",
@@ -133819,7 +133824,7 @@
       {
         "start_time": "2026-10-10T00:00:00+00:00",
         "end_time": "2026-10-11T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261010_v002.0005.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261010_v002.0006.cdf"
       },
       {
         "start_time": "2026-10-11T00:00:00+00:00",
@@ -133834,7 +133839,7 @@
       {
         "start_time": "2026-10-13T00:00:00+00:00",
         "end_time": "2026-10-14T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261013_v002.0006.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261013_v002.0007.cdf"
       },
       {
         "start_time": "2026-10-14T00:00:00+00:00",
@@ -133854,12 +133859,12 @@
       {
         "start_time": "2026-10-17T00:00:00+00:00",
         "end_time": "2026-10-18T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261017_v002.0002.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261017_v002.0003.cdf"
       },
       {
         "start_time": "2026-10-18T00:00:00+00:00",
         "end_time": "2026-10-19T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261018_v002.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261018_v002.0010.cdf"
       },
       {
         "start_time": "2026-10-19T00:00:00+00:00",
@@ -133874,7 +133879,7 @@
       {
         "start_time": "2026-10-21T00:00:00+00:00",
         "end_time": "2026-10-22T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261021_v002.0013.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261021_v002.0014.cdf"
       },
       {
         "start_time": "2026-10-22T00:00:00+00:00",
@@ -133884,7 +133889,7 @@
       {
         "start_time": "2026-10-23T00:00:00+00:00",
         "end_time": "2026-10-24T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261023_v002.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261023_v002.0010.cdf"
       },
       {
         "start_time": "2026-10-24T00:00:00+00:00",
@@ -133904,12 +133909,12 @@
       {
         "start_time": "2026-10-27T00:00:00+00:00",
         "end_time": "2026-10-28T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261027_v002.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261027_v002.0010.cdf"
       },
       {
         "start_time": "2026-10-28T00:00:00+00:00",
         "end_time": "2026-10-29T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261028_v002.0005.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261028_v002.0006.cdf"
       },
       {
         "start_time": "2026-10-29T00:00:00+00:00",
@@ -133919,22 +133924,22 @@
       {
         "start_time": "2026-10-30T00:00:00+00:00",
         "end_time": "2026-10-31T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261030_v002.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261030_v002.0010.cdf"
       },
       {
         "start_time": "2026-10-31T00:00:00+00:00",
         "end_time": "2026-11-01T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261031_v002.0006.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/10/imap_swe_l3_sci_20261031_v002.0007.cdf"
       },
       {
         "start_time": "2026-11-01T00:00:00+00:00",
         "end_time": "2026-11-02T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261101_v002.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261101_v002.0010.cdf"
       },
       {
         "start_time": "2026-11-02T00:00:00+00:00",
         "end_time": "2026-11-03T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261102_v002.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261102_v002.0011.cdf"
       },
       {
         "start_time": "2026-11-03T00:00:00+00:00",
@@ -133944,7 +133949,7 @@
       {
         "start_time": "2026-11-04T00:00:00+00:00",
         "end_time": "2026-11-05T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261104_v002.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261104_v002.0010.cdf"
       },
       {
         "start_time": "2026-11-05T00:00:00+00:00",
@@ -133954,222 +133959,222 @@
       {
         "start_time": "2026-11-06T00:00:00+00:00",
         "end_time": "2026-11-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261106_v002.0012.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261106_v002.0013.cdf"
       },
       {
         "start_time": "2026-11-07T00:00:00+00:00",
         "end_time": "2026-11-08T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261107_v002.0008.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261107_v002.0009.cdf"
       },
       {
         "start_time": "2026-11-08T00:00:00+00:00",
         "end_time": "2026-11-09T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261108_v002.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261108_v002.0010.cdf"
       },
       {
         "start_time": "2026-11-09T00:00:00+00:00",
         "end_time": "2026-11-10T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261109_v002.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261109_v002.0011.cdf"
       },
       {
         "start_time": "2026-11-10T00:00:00+00:00",
         "end_time": "2026-11-11T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261110_v002.0011.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261110_v002.0012.cdf"
       },
       {
         "start_time": "2026-11-11T00:00:00+00:00",
         "end_time": "2026-11-12T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261111_v002.0009.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261111_v002.0010.cdf"
       },
       {
         "start_time": "2026-11-12T00:00:00+00:00",
         "end_time": "2026-11-13T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261112_v002.0006.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261112_v002.0007.cdf"
       },
       {
         "start_time": "2026-11-13T00:00:00+00:00",
         "end_time": "2026-11-14T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261113_v002.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261113_v002.0011.cdf"
       },
       {
         "start_time": "2026-11-14T00:00:00+00:00",
         "end_time": "2026-11-15T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261114_v002.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261114_v002.0011.cdf"
       },
       {
         "start_time": "2026-11-15T00:00:00+00:00",
         "end_time": "2026-11-16T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261115_v002.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261115_v002.0011.cdf"
       },
       {
         "start_time": "2026-11-16T00:00:00+00:00",
         "end_time": "2026-11-17T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261116_v002.0005.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261116_v002.0006.cdf"
       },
       {
         "start_time": "2026-11-17T00:00:00+00:00",
         "end_time": "2026-11-18T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261117_v002.0008.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261117_v002.0009.cdf"
       },
       {
         "start_time": "2026-11-18T00:00:00+00:00",
         "end_time": "2026-11-19T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261118_v002.0003.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261118_v002.0004.cdf"
       },
       {
         "start_time": "2026-11-19T00:00:00+00:00",
         "end_time": "2026-11-20T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261119_v002.0005.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261119_v002.0006.cdf"
       },
       {
         "start_time": "2026-11-20T00:00:00+00:00",
         "end_time": "2026-11-21T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261120_v002.0004.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261120_v002.0005.cdf"
       },
       {
         "start_time": "2026-11-21T00:00:00+00:00",
         "end_time": "2026-11-22T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261121_v002.0004.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261121_v002.0005.cdf"
       },
       {
         "start_time": "2026-11-22T00:00:00+00:00",
         "end_time": "2026-11-23T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261122_v002.0004.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261122_v002.0005.cdf"
       },
       {
         "start_time": "2026-11-23T00:00:00+00:00",
         "end_time": "2026-11-24T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261123_v002.0005.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261123_v002.0006.cdf"
       },
       {
         "start_time": "2026-11-24T00:00:00+00:00",
         "end_time": "2026-11-25T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261124_v002.0006.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261124_v002.0007.cdf"
       },
       {
         "start_time": "2026-11-25T00:00:00+00:00",
         "end_time": "2026-11-26T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261125_v002.0004.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261125_v002.0005.cdf"
       },
       {
         "start_time": "2026-11-26T00:00:00+00:00",
         "end_time": "2026-11-27T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261126_v002.0006.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261126_v002.0007.cdf"
       },
       {
         "start_time": "2026-11-27T00:00:00+00:00",
         "end_time": "2026-11-28T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261127_v002.0006.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261127_v002.0007.cdf"
       },
       {
         "start_time": "2026-11-28T00:00:00+00:00",
         "end_time": "2026-11-29T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261128_v002.0004.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261128_v002.0005.cdf"
       },
       {
         "start_time": "2026-11-29T00:00:00+00:00",
         "end_time": "2026-11-30T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261129_v002.0005.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261129_v002.0006.cdf"
       },
       {
         "start_time": "2026-11-30T00:00:00+00:00",
         "end_time": "2026-12-01T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261130_v002.0007.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/11/imap_swe_l3_sci_20261130_v002.0008.cdf"
       },
       {
         "start_time": "2026-12-01T00:00:00+00:00",
         "end_time": "2026-12-02T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261201_v002.0004.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261201_v002.0005.cdf"
       },
       {
         "start_time": "2026-12-02T00:00:00+00:00",
         "end_time": "2026-12-03T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261202_v002.0004.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261202_v002.0005.cdf"
       },
       {
         "start_time": "2026-12-03T00:00:00+00:00",
         "end_time": "2026-12-04T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261203_v002.0005.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261203_v002.0006.cdf"
       },
       {
         "start_time": "2026-12-04T00:00:00+00:00",
         "end_time": "2026-12-05T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261204_v002.0003.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261204_v002.0004.cdf"
       },
       {
         "start_time": "2026-12-05T00:00:00+00:00",
         "end_time": "2026-12-06T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261205_v002.0005.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261205_v002.0006.cdf"
       },
       {
         "start_time": "2026-12-06T00:00:00+00:00",
         "end_time": "2026-12-07T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261206_v002.0003.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261206_v002.0004.cdf"
       },
       {
         "start_time": "2026-12-07T00:00:00+00:00",
         "end_time": "2026-12-08T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261207_v002.0004.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261207_v002.0005.cdf"
       },
       {
         "start_time": "2026-12-08T00:00:00+00:00",
         "end_time": "2026-12-09T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261208_v002.0005.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261208_v002.0006.cdf"
       },
       {
         "start_time": "2026-12-09T00:00:00+00:00",
         "end_time": "2026-12-10T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261209_v002.0004.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261209_v002.0005.cdf"
       },
       {
         "start_time": "2026-12-10T00:00:00+00:00",
         "end_time": "2026-12-11T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261210_v002.0004.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261210_v002.0005.cdf"
       },
       {
         "start_time": "2026-12-11T00:00:00+00:00",
         "end_time": "2026-12-12T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261211_v002.0004.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261211_v002.0005.cdf"
       },
       {
         "start_time": "2026-12-12T00:00:00+00:00",
         "end_time": "2026-12-13T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261212_v002.0003.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261212_v002.0004.cdf"
       },
       {
         "start_time": "2026-12-13T00:00:00+00:00",
         "end_time": "2026-12-14T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261213_v002.0002.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261213_v002.0003.cdf"
       },
       {
         "start_time": "2026-12-14T00:00:00+00:00",
         "end_time": "2026-12-15T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261214_v002.0003.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261214_v002.0004.cdf"
       },
       {
         "start_time": "2026-12-15T00:00:00+00:00",
         "end_time": "2026-12-16T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261215_v002.0002.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261215_v002.0003.cdf"
       },
       {
         "start_time": "2026-12-16T00:00:00+00:00",
         "end_time": "2026-12-17T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261216_v002.0002.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261216_v002.0003.cdf"
       },
       {
         "start_time": "2026-12-17T00:00:00+00:00",
         "end_time": "2026-12-18T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261217_v002.0002.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261217_v002.0003.cdf"
       },
       {
         "start_time": "2026-12-18T00:00:00+00:00",
         "end_time": "2026-12-19T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261218_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261218_v002.0002.cdf"
       },
       {
         "start_time": "2026-12-19T00:00:00+00:00",
         "end_time": "2026-12-20T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261219_v002.0001.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l3/2026/12/imap_swe_l3_sci_20261219_v002.0002.cdf"
       }
     ]
   },
@@ -137154,7 +137159,7 @@
     ],
     "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-1yr",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 12 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -137169,7 +137174,7 @@
       {
         "start_time": "2025-12-25T00:00:00+00:00",
         "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-1yr_20251225_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-1yr_20251225_v001.0016.cdf"
       }
     ]
   },
@@ -137226,7 +137231,7 @@
     ],
     "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-1yr",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 12 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -137241,7 +137246,7 @@
       {
         "start_time": "2025-12-25T00:00:00+00:00",
         "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-1yr_20251225_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-1yr_20251225_v001.0016.cdf"
       }
     ]
   },
@@ -137298,7 +137303,7 @@
     ],
     "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-1yr",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 12 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -137313,7 +137318,7 @@
       {
         "start_time": "2025-12-25T00:00:00+00:00",
         "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-1yr_20251225_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-1yr_20251225_v001.0016.cdf"
       }
     ]
   },
@@ -137754,7 +137759,7 @@
     ],
     "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-1yr",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 12 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -137769,7 +137774,7 @@
       {
         "start_time": "2025-12-25T00:00:00+00:00",
         "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-1yr_20251225_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-1yr_20251225_v001.0016.cdf"
       }
     ]
   },
@@ -137826,7 +137831,7 @@
     ],
     "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-1yr",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 12 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -137841,7 +137846,7 @@
       {
         "start_time": "2025-12-25T00:00:00+00:00",
         "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-1yr_20251225_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-1yr_20251225_v001.0016.cdf"
       }
     ]
   },
@@ -137898,7 +137903,7 @@
     ],
     "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-1yr",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 12 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -137913,7 +137918,7 @@
       {
         "start_time": "2025-12-25T00:00:00+00:00",
         "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-1yr_20251225_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-1yr_20251225_v001.0016.cdf"
       }
     ]
   },
@@ -138330,7 +138335,7 @@
     ],
     "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-1yr",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 12 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -138345,7 +138350,7 @@
       {
         "start_time": "2025-12-25T00:00:00+00:00",
         "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-1yr_20251225_v001.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-1yr_20251225_v001.0011.cdf"
       }
     ]
   },
@@ -138402,7 +138407,7 @@
     ],
     "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-1yr",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 12 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -138417,7 +138422,7 @@
       {
         "start_time": "2025-12-25T00:00:00+00:00",
         "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-1yr_20251225_v001.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-1yr_20251225_v001.0011.cdf"
       }
     ]
   },
@@ -138474,7 +138479,7 @@
     ],
     "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-1yr",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 12 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -138489,7 +138494,7 @@
       {
         "start_time": "2025-12-25T00:00:00+00:00",
         "end_time": "2026-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-1yr_20251225_v001.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2025/12/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-1yr_20251225_v001.0011.cdf"
       }
     ]
   },
@@ -138960,7 +138965,7 @@
     ],
     "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-6mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 6 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -138980,7 +138985,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-6mo_20260625_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-6mo_20260625_v001.0016.cdf"
       }
     ]
   },
@@ -139037,7 +139042,7 @@
     ],
     "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-6mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 6 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -139057,7 +139062,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-6mo_20260625_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-6mo_20260625_v001.0016.cdf"
       }
     ]
   },
@@ -139114,7 +139119,7 @@
     ],
     "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-6mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 6 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -139134,7 +139139,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0016.cdf"
       }
     ]
   },
@@ -139605,7 +139610,7 @@
     ],
     "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-6mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 6 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -139625,7 +139630,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-6mo_20260625_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-6mo_20260625_v001.0016.cdf"
       }
     ]
   },
@@ -139682,7 +139687,7 @@
     ],
     "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-6mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 6 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -139702,7 +139707,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-6mo_20260625_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-6mo_20260625_v001.0016.cdf"
       }
     ]
   },
@@ -139759,7 +139764,7 @@
     ],
     "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-6mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 6 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -139779,7 +139784,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0016.cdf"
       }
     ]
   },
@@ -140226,7 +140231,7 @@
     ],
     "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-6mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 6 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -140246,7 +140251,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-6mo_20260625_v001.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-6mo_20260625_v001.0011.cdf"
       }
     ]
   },
@@ -140303,7 +140308,7 @@
     ],
     "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-6mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 6 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -140323,7 +140328,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-6mo_20260625_v001.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-6mo_20260625_v001.0011.cdf"
       }
     ]
   },
@@ -140380,7 +140385,7 @@
     ],
     "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-6mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 6 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -140400,7 +140405,7 @@
       {
         "start_time": "2026-06-25T00:00:00+00:00",
         "end_time": "2026-12-24T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0010.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/06/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-6mo_20260625_v001.0011.cdf"
       }
     ]
   },
@@ -140931,7 +140936,7 @@
     ],
     "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-3mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 3 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -140961,7 +140966,7 @@
       {
         "start_time": "2026-09-25T00:00:00+00:00",
         "end_time": "2026-12-25T07:30:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-3mo_20260925_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-2deg-3mo_20260925_v001.0016.cdf"
       }
     ]
   },
@@ -141018,7 +141023,7 @@
     ],
     "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-3mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 3 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -141048,7 +141053,7 @@
       {
         "start_time": "2026-09-25T00:00:00+00:00",
         "end_time": "2026-12-25T07:30:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-3mo_20260925_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-4deg-3mo_20260925_v001.0016.cdf"
       }
     ]
   },
@@ -141105,7 +141110,7 @@
     ],
     "logical_source": "imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-3mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-45 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 3 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -141135,7 +141140,7 @@
       {
         "start_time": "2026-09-25T00:00:00+00:00",
         "end_time": "2026-12-25T07:30:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-3mo_20260925_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_u45-spx-h-hf-sp-full-hae-6deg-3mo_20260925_v001.0016.cdf"
       }
     ]
   },
@@ -141666,7 +141671,7 @@
     ],
     "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-3mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 3 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -141696,7 +141701,7 @@
       {
         "start_time": "2026-09-25T00:00:00+00:00",
         "end_time": "2026-12-25T07:30:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-3mo_20260925_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-2deg-3mo_20260925_v001.0016.cdf"
       }
     ]
   },
@@ -141753,7 +141758,7 @@
     ],
     "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-3mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 3 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -141783,7 +141788,7 @@
       {
         "start_time": "2026-09-25T00:00:00+00:00",
         "end_time": "2026-12-25T07:30:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-3mo_20260925_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-4deg-3mo_20260925_v001.0016.cdf"
       }
     ]
   },
@@ -141840,7 +141845,7 @@
     ],
     "logical_source": "imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-3mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra-90 Sensor, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 3 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -141870,7 +141875,7 @@
       {
         "start_time": "2026-09-25T00:00:00+00:00",
         "end_time": "2026-12-25T07:30:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-3mo_20260925_v001.0015.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_u90-spx-h-hf-sp-full-hae-6deg-3mo_20260925_v001.0016.cdf"
       }
     ]
   },
@@ -142377,7 +142382,7 @@
     ],
     "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-3mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 2 degree, 3 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -142407,7 +142412,7 @@
       {
         "start_time": "2026-09-25T00:00:00+00:00",
         "end_time": "2026-12-25T07:30:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-3mo_20260925_v001.0016.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-2deg-3mo_20260925_v001.0017.cdf"
       }
     ]
   },
@@ -142464,7 +142469,7 @@
     ],
     "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-3mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 4 degree, 3 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -142494,7 +142499,7 @@
       {
         "start_time": "2026-09-25T00:00:00+00:00",
         "end_time": "2026-12-25T07:30:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-3mo_20260925_v001.0016.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-4deg-3mo_20260925_v001.0017.cdf"
       }
     ]
   },
@@ -142551,7 +142556,7 @@
     ],
     "logical_source": "imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-3mo",
     "logical_source_description": "IMAP Ultra Instrument Level 3 Ultra Combined, Spectral Index, Hydrogen, Heliospheric Frame, Survival Probability-Corrected, Full Spin, HAE, Rectangular 6 degree, 3 Month Map",
-    "generation_date": "2026-12-20",
+    "generation_date": "2026-12-22",
     "data_level": "l3",
     "instrument": "IMAP-Ultra",
     "mission": "IMAP",
@@ -142581,7 +142586,7 @@
       {
         "start_time": "2026-09-25T00:00:00+00:00",
         "end_time": "2026-12-25T07:30:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-3mo_20260925_v001.0016.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/ultra/l3/2026/09/imap_ultra_l3_ulc-spx-h-hf-sp-full-hae-6deg-3mo_20260925_v001.0017.cdf"
       }
     ]
   }
