@@ -111596,7 +111596,7 @@
     ],
     "logical_source": "imap_swapi_l2_sci",
     "logical_source_description": "IMAP Mission SWAPI Instrument Level-2 Science Data",
-    "generation_date": "2026-12-28",
+    "generation_date": "2026-12-30",
     "data_level": "l2",
     "instrument": "SWAPI",
     "mission": "IMAP",
@@ -113652,6 +113652,11 @@
         "start_time": "2026-12-28T00:00:00+00:00",
         "end_time": "2026-12-29T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l2/2026/12/imap_swapi_l2_sci_20261228_v002.0002.cdf"
+      },
+      {
+        "start_time": "2026-12-29T00:00:00+00:00",
+        "end_time": "2026-12-30T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l2/2026/12/imap_swapi_l2_sci_20261229_v002.0001.cdf"
       }
     ]
   },
