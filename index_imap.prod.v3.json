@@ -53337,7 +53337,7 @@
     ],
     "logical_source": "imap_glows_l2_hist",
     "logical_source_description": "IMAP Mission GLOWS Instrument Level-2 Histogram Data",
-    "generation_date": "2026-12-30",
+    "generation_date": "2027-01-01",
     "data_level": "l2",
     "instrument": "GLOWS",
     "mission": "IMAP",
@@ -55353,6 +55353,11 @@
         "start_time": "2026-12-27T00:00:00+00:00",
         "end_time": "2026-12-28T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/glows/l2/2026/12/imap_glows_l2_hist_20261227-repoint00475_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-30T00:00:00+00:00",
+        "end_time": "2026-12-31T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/glows/l2/2026/12/imap_glows_l2_hist_20261230-repoint00478_v002.0001.cdf"
       }
     ]
   },
@@ -89239,7 +89244,7 @@
     ],
     "logical_source": "imap_idex_l2a_sci-10days",
     "logical_source_description": "IMAP Mission IDEX Instrument Level-2A 10-Day Data",
-    "generation_date": "2026-12-30",
+    "generation_date": "2027-01-01",
     "data_level": "l2a",
     "instrument": "IDEX",
     "mission": "IMAP",
@@ -89465,6 +89470,11 @@
         "start_time": "2026-12-16T00:00:00+00:00",
         "end_time": "2026-12-17T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/idex/l2a/2026/12/imap_idex_l2a_sci-10days_20261216_v004.0005.cdf"
+      },
+      {
+        "start_time": "2026-12-26T00:00:00+00:00",
+        "end_time": "2026-12-27T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/idex/l2a/2026/12/imap_idex_l2a_sci-10days_20261226_v004.0001.cdf"
       }
     ]
   },
@@ -89529,7 +89539,7 @@
     ],
     "logical_source": "imap_idex_l2b_sci-10days",
     "logical_source_description": "IMAP Mission IDEX Instrument Level-2B 10-Day Data",
-    "generation_date": "2026-12-30",
+    "generation_date": "2027-01-01",
     "data_level": "l2b",
     "instrument": "IDEX",
     "mission": "IMAP",
@@ -89755,6 +89765,11 @@
         "start_time": "2026-12-16T00:00:00+00:00",
         "end_time": "2026-12-17T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/idex/l2b/2026/12/imap_idex_l2b_sci-10days_20261216_v004.0005.cdf"
+      },
+      {
+        "start_time": "2026-12-26T00:00:00+00:00",
+        "end_time": "2026-12-27T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/idex/l2b/2026/12/imap_idex_l2b_sci-10days_20261226_v004.0001.cdf"
       }
     ]
   },
@@ -89912,7 +89927,7 @@
     ],
     "logical_source": "imap_idex_l2c_rectangular-map-10days",
     "logical_source_description": "IMAP Mission IDEX Instrument Level-2C Rectangular Map 10-Day Data",
-    "generation_date": "2026-12-30",
+    "generation_date": "2027-01-01",
     "data_level": "l2c",
     "instrument": "IDEX",
     "mission": "IMAP",
@@ -90138,6 +90153,11 @@
         "start_time": "2026-12-16T00:00:00+00:00",
         "end_time": "2026-12-17T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/idex/l2c/2026/12/imap_idex_l2c_rectangular-map-10days_20261216_v002.0005.cdf"
+      },
+      {
+        "start_time": "2026-12-26T00:00:00+00:00",
+        "end_time": "2026-12-27T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/idex/l2c/2026/12/imap_idex_l2c_rectangular-map-10days_20261226_v002.0001.cdf"
       }
     ]
   },
@@ -97766,7 +97786,7 @@
     ],
     "logical_source": "imap_lo_l3_l090-isn-h-sf-nsp-ram-hae-6deg-1yr",
     "logical_source_description": "IMAP-lo Level-3",
-    "generation_date": "2026-12-30",
+    "generation_date": "2027-01-01",
     "data_level": "l3",
     "instrument": "IMAP-Lo",
     "mission": "IMAP",
@@ -97786,7 +97806,7 @@
       {
         "start_time": "2026-12-25T00:00:00+00:00",
         "end_time": "2027-12-25T06:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_l090-isn-h-sf-nsp-ram-hae-6deg-1yr_20261225_v001.0005.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_l090-isn-h-sf-nsp-ram-hae-6deg-1yr_20261225_v001.0006.cdf"
       }
     ]
   },
@@ -97899,7 +97919,7 @@
     ],
     "logical_source": "imap_lo_l3_ilo-spxnsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo",
     "logical_source_description": "IMAP-lo Level-3 Spectral Fit Index Map",
-    "generation_date": "2026-12-30",
+    "generation_date": "2027-01-01",
     "data_level": "l3",
     "instrument": "IMAP-Lo",
     "mission": "IMAP",
@@ -97919,7 +97939,7 @@
       {
         "start_time": "2026-12-25T00:00:00+00:00",
         "end_time": "2027-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_ilo-spxnsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20261225_v001.0006.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_ilo-spxnsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20261225_v001.0007.cdf"
       }
     ]
   },
@@ -97976,7 +97996,7 @@
     ],
     "logical_source": "imap_lo_l3_ilo-spxsbsMsk-h-hf-nsp-ram-hae-6deg-6mo",
     "logical_source_description": "IMAP-lo Level-3 Spectral Fit Index Map",
-    "generation_date": "2026-12-30",
+    "generation_date": "2027-01-01",
     "data_level": "l3",
     "instrument": "IMAP-Lo",
     "mission": "IMAP",
@@ -97996,7 +98016,7 @@
       {
         "start_time": "2026-12-25T00:00:00+00:00",
         "end_time": "2027-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_ilo-spxsbsMsk-h-hf-nsp-ram-hae-6deg-6mo_20261225_v001.0006.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_ilo-spxsbsMsk-h-hf-nsp-ram-hae-6deg-6mo_20261225_v001.0007.cdf"
       }
     ]
   },
@@ -98053,7 +98073,7 @@
     ],
     "logical_source": "imap_lo_l3_ilo-spxsbsMsk-h-sf-nsp-ram-hae-6deg-6mo",
     "logical_source_description": "IMAP-lo Level-3 Spectral Fit Index Map",
-    "generation_date": "2026-12-30",
+    "generation_date": "2027-01-01",
     "data_level": "l3",
     "instrument": "IMAP-Lo",
     "mission": "IMAP",
@@ -98073,7 +98093,7 @@
       {
         "start_time": "2026-12-25T00:00:00+00:00",
         "end_time": "2027-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_ilo-spxsbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20261225_v001.0006.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_ilo-spxsbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20261225_v001.0007.cdf"
       }
     ]
   },
@@ -98130,7 +98150,7 @@
     ],
     "logical_source": "imap_lo_l3_ilo-spxsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo",
     "logical_source_description": "IMAP-lo Level-3 Spectral Fit Index Map",
-    "generation_date": "2026-12-30",
+    "generation_date": "2027-01-01",
     "data_level": "l3",
     "instrument": "IMAP-Lo",
     "mission": "IMAP",
@@ -98150,7 +98170,7 @@
       {
         "start_time": "2026-12-25T00:00:00+00:00",
         "end_time": "2027-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_ilo-spxsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20261225_v001.0006.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_ilo-spxsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20261225_v001.0007.cdf"
       }
     ]
   },
@@ -99055,7 +99075,7 @@
     ],
     "logical_source": "imap_lo_l3_l090-spxnsnbs-h-sf-nsp-ram-hae-6deg-6mo",
     "logical_source_description": "IMAP-lo Level-3 Spectral Fit Index Map",
-    "generation_date": "2026-12-30",
+    "generation_date": "2027-01-01",
     "data_level": "l3",
     "instrument": "IMAP-Lo",
     "mission": "IMAP",
@@ -99075,7 +99095,7 @@
       {
         "start_time": "2026-12-25T00:00:00+00:00",
         "end_time": "2027-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_l090-spxnsnbs-h-sf-nsp-ram-hae-6deg-6mo_20261225_v001.0006.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_l090-spxnsnbs-h-sf-nsp-ram-hae-6deg-6mo_20261225_v001.0007.cdf"
       }
     ]
   },
@@ -99132,7 +99152,7 @@
     ],
     "logical_source": "imap_lo_l3_l090-spxnsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo",
     "logical_source_description": "IMAP-lo Level-3 Spectral Fit Index Map",
-    "generation_date": "2026-12-30",
+    "generation_date": "2027-01-01",
     "data_level": "l3",
     "instrument": "IMAP-Lo",
     "mission": "IMAP",
@@ -99152,7 +99172,7 @@
       {
         "start_time": "2026-12-25T00:00:00+00:00",
         "end_time": "2027-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_l090-spxnsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20261225_v001.0006.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_l090-spxnsnbsMsk-h-sf-nsp-ram-hae-6deg-6mo_20261225_v001.0007.cdf"
       }
     ]
   },
@@ -99209,7 +99229,7 @@
     ],
     "logical_source": "imap_lo_l3_l090-spxsbs-h-hf-nsp-ram-hae-6deg-6mo",
     "logical_source_description": "IMAP-lo Level-3 Spectral Fit Index Map",
-    "generation_date": "2026-12-30",
+    "generation_date": "2027-01-01",
     "data_level": "l3",
     "instrument": "IMAP-Lo",
     "mission": "IMAP",
@@ -99229,7 +99249,7 @@
       {
         "start_time": "2026-12-25T00:00:00+00:00",
         "end_time": "2027-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_l090-spxsbs-h-hf-nsp-ram-hae-6deg-6mo_20261225_v001.0006.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_l090-spxsbs-h-hf-nsp-ram-hae-6deg-6mo_20261225_v001.0007.cdf"
       }
     ]
   },
@@ -99358,7 +99378,7 @@
     ],
     "logical_source": "imap_lo_l3_l090-spxsbsMsk-h-hf-nsp-ram-hae-6deg-6mo",
     "logical_source_description": "IMAP-lo Level-3 Spectral Fit Index Map",
-    "generation_date": "2026-12-30",
+    "generation_date": "2027-01-01",
     "data_level": "l3",
     "instrument": "IMAP-Lo",
     "mission": "IMAP",
@@ -99378,7 +99398,7 @@
       {
         "start_time": "2026-12-25T00:00:00+00:00",
         "end_time": "2027-06-25T15:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_l090-spxsbsMsk-h-hf-nsp-ram-hae-6deg-6mo_20261225_v001.0006.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/lo/l3/2026/12/imap_lo_l3_l090-spxsbsMsk-h-hf-nsp-ram-hae-6deg-6mo_20261225_v001.0007.cdf"
       }
     ]
   },
@@ -127614,7 +127634,7 @@
       {
         "start_time": "2026-12-30T00:00:00+00:00",
         "end_time": "2026-12-31T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/12/imap_swapi_l3a_proton-sw_20261230_v004.0003.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/12/imap_swapi_l3a_proton-sw_20261230_v004.0004.cdf"
       }
     ]
   },
@@ -129728,7 +129748,7 @@
       {
         "start_time": "2026-12-30T00:00:00+00:00",
         "end_time": "2026-12-31T00:00:00+00:00",
-        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/12/imap_swapi_l3a_pui-he_20261230_v002.0003.cdf"
+        "url": "https://api.imap-mission.com/authorized/download/imap/swapi/l3a/2026/12/imap_swapi_l3a_pui-he_20261230_v002.0004.cdf"
       }
     ]
   },
@@ -131917,7 +131937,7 @@
     ],
     "logical_source": "imap_swe_l2_sci",
     "logical_source_description": "IMAP Mission SWE Instrument Level-2 Science Data",
-    "generation_date": "2026-12-30",
+    "generation_date": "2027-01-01",
     "data_level": "l2",
     "instrument": "SWE",
     "mission": "IMAP",
@@ -134063,6 +134083,16 @@
         "start_time": "2026-12-29T00:00:00+00:00",
         "end_time": "2026-12-30T00:00:00+00:00",
         "url": "https://api.imap-mission.com/authorized/download/imap/swe/l2/2026/12/imap_swe_l2_sci_20261229_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-30T00:00:00+00:00",
+        "end_time": "2026-12-31T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l2/2026/12/imap_swe_l2_sci_20261230_v002.0001.cdf"
+      },
+      {
+        "start_time": "2026-12-31T00:00:00+00:00",
+        "end_time": "2027-01-01T00:00:00+00:00",
+        "url": "https://api.imap-mission.com/authorized/download/imap/swe/l2/2026/12/imap_swe_l2_sci_20261231_v002.0001.cdf"
       }
     ]
   },
